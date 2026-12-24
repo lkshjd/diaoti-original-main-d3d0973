@@ -1,0 +1,576 @@
+{
+  "summary": {
+    "日": {
+      "max_ecliptic_diff": 0.0,
+      "max_horizon_diff": 0.0,
+      "case_ecliptic": "beijing_sample",
+      "case_horizon": "beijing_sample"
+    },
+    "月": {
+      "max_ecliptic_diff": 0.0,
+      "max_horizon_diff": 0.0,
+      "case_ecliptic": "beijing_sample",
+      "case_horizon": "beijing_sample"
+    },
+    "水": {
+      "max_ecliptic_diff": 0.0,
+      "max_horizon_diff": 0.0,
+      "case_ecliptic": "beijing_sample",
+      "case_horizon": "beijing_sample"
+    },
+    "金": {
+      "max_ecliptic_diff": 0.0,
+      "max_horizon_diff": 0.0,
+      "case_ecliptic": "beijing_sample",
+      "case_horizon": "beijing_sample"
+    },
+    "火": {
+      "max_ecliptic_diff": 0.0,
+      "max_horizon_diff": 0.0,
+      "case_ecliptic": "beijing_sample",
+      "case_horizon": "beijing_sample"
+    },
+    "木": {
+      "max_ecliptic_diff": 0.0,
+      "max_horizon_diff": 0.0,
+      "case_ecliptic": "beijing_sample",
+      "case_horizon": "beijing_sample"
+    },
+    "土": {
+      "max_ecliptic_diff": 0.0,
+      "max_horizon_diff": 0.0,
+      "case_ecliptic": "beijing_sample",
+      "case_horizon": "beijing_sample"
+    },
+    "罗": {
+      "max_ecliptic_diff": 0.0,
+      "max_horizon_diff": 0.0,
+      "case_ecliptic": "beijing_sample",
+      "case_horizon": "beijing_sample"
+    },
+    "计": {
+      "max_ecliptic_diff": 0.0,
+      "max_horizon_diff": 0.0,
+      "case_ecliptic": "beijing_sample",
+      "case_horizon": "beijing_sample"
+    },
+    "孛": {
+      "max_ecliptic_diff": 0.0,
+      "max_horizon_diff": 0.0,
+      "case_ecliptic": "beijing_sample",
+      "case_horizon": "beijing_sample"
+    },
+    "气": {
+      "max_ecliptic_diff": 0.0,
+      "max_horizon_diff": 0.0,
+      "case_ecliptic": "beijing_sample",
+      "case_horizon": "beijing_sample"
+    }
+  },
+  "cases": [
+    {
+      "case": {
+        "name": "beijing_sample",
+        "y": 2026,
+        "m": 6,
+        "d": 23,
+        "hh": 0,
+        "mm": 14,
+        "lon": 116.4,
+        "lat": 39.9,
+        "mag_shift": 0.0
+      },
+      "jd_ut": 2461214.509722222,
+      "rows": [
+        {
+          "name": "日",
+          "ecliptic_java_deg": 223.4165468793433,
+          "ecliptic_dart4_deg": 223.4165468793433,
+          "ecliptic_diff_deg": 0.0,
+          "raw_swe_az": 268.82348640951034,
+          "horizon_java_deg": 226.17651359048966,
+          "horizon_dart4_deg": 226.17651359048966,
+          "horizon_diff_deg": 0.0
+        },
+        {
+          "name": "月",
+          "ecliptic_java_deg": 120.63061779075088,
+          "ecliptic_dart4_deg": 120.63061779075088,
+          "ecliptic_diff_deg": 0.0,
+          "raw_swe_az": 214.06973431972392,
+          "horizon_java_deg": 280.9302656802761,
+          "horizon_dart4_deg": 280.9302656802761,
+          "horizon_diff_deg": 0.0
+        },
+        {
+          "name": "水",
+          "ecliptic_java_deg": 200.46055053729606,
+          "ecliptic_dart4_deg": 200.46055053729606,
+          "ecliptic_diff_deg": 0.0,
+          "raw_swe_az": 256.5615750230253,
+          "horizon_java_deg": 238.43842497697472,
+          "horizon_dart4_deg": 238.43842497697472,
+          "horizon_diff_deg": 0.0
+        },
+        {
+          "name": "金",
+          "ecliptic_java_deg": 183.9317295466301,
+          "ecliptic_dart4_deg": 183.9317295466301,
+          "ecliptic_diff_deg": 0.0,
+          "raw_swe_az": 247.00377394180975,
+          "horizon_java_deg": 247.99622605819025,
+          "horizon_dart4_deg": 247.99622605819025,
+          "horizon_diff_deg": 0.0
+        },
+        {
+          "name": "火",
+          "ecliptic_java_deg": 259.15720217401963,
+          "ecliptic_dart4_deg": 259.15720217401963,
+          "ecliptic_diff_deg": 0.0,
+          "raw_swe_az": 310.81342739503305,
+          "horizon_java_deg": 184.18657260496695,
+          "horizon_dart4_deg": 184.18657260496695,
+          "horizon_diff_deg": 0.0
+        },
+        {
+          "name": "木",
+          "ecliptic_java_deg": 196.53128190887344,
+          "ecliptic_dart4_deg": 196.53128190887344,
+          "ecliptic_diff_deg": 0.0,
+          "raw_swe_az": 253.92484449249332,
+          "horizon_java_deg": 241.07515550750668,
+          "horizon_dart4_deg": 241.07515550750668,
+          "horizon_diff_deg": 0.0
+        },
+        {
+          "name": "土",
+          "ecliptic_java_deg": 301.205899849478,
+          "ecliptic_dart4_deg": 301.205899849478,
+          "ecliptic_diff_deg": 0.0,
+          "raw_swe_az": 27.879606739227484,
+          "horizon_java_deg": 107.12039326077252,
+          "horizon_dart4_deg": 107.12039326077252,
+          "horizon_diff_deg": 0.0
+        },
+        {
+          "name": "罗",
+          "ecliptic_java_deg": 163.08957230032127,
+          "ecliptic_dart4_deg": 163.08957230032127,
+          "ecliptic_diff_deg": 0.0,
+          "raw_swe_az": 239.55467272466376,
+          "horizon_java_deg": 255.44532727533624,
+          "horizon_dart4_deg": 255.44532727533624,
+          "horizon_diff_deg": 0.0
+        },
+        {
+          "name": "计",
+          "ecliptic_java_deg": 343.08957230032127,
+          "ecliptic_dart4_deg": 343.08957230032127,
+          "ecliptic_diff_deg": 0.0,
+          "raw_swe_az": 59.55467272466382,
+          "horizon_java_deg": 75.44532727533618,
+          "horizon_dart4_deg": 75.44532727533618,
+          "horizon_diff_deg": 0.0
+        },
+        {
+          "name": "孛",
+          "ecliptic_java_deg": 54.36116431324717,
+          "ecliptic_dart4_deg": 54.36116431324717,
+          "ecliptic_diff_deg": 0.0,
+          "raw_swe_az": 97.26491705899343,
+          "horizon_java_deg": 37.73508294100657,
+          "horizon_dart4_deg": 37.73508294100657,
+          "horizon_diff_deg": 0.0
+        },
+        {
+          "name": "气",
+          "ecliptic_java_deg": 145.22109542385,
+          "ecliptic_dart4_deg": 145.22109542385,
+          "ecliptic_diff_deg": 0.0,
+          "raw_swe_az": 230.13445638528515,
+          "horizon_java_deg": 264.86554361471485,
+          "horizon_dart4_deg": 264.86554361471485,
+          "horizon_diff_deg": 0.0
+        }
+      ]
+    },
+    {
+      "case": {
+        "name": "urumqi_sample",
+        "y": 2026,
+        "m": 6,
+        "d": 15,
+        "hh": 17,
+        "mm": 58,
+        "lon": 87.6,
+        "lat": 43.8,
+        "mag_shift": 0.0
+      },
+      "jd_ut": 2461207.248611111,
+      "rows": [
+        {
+          "name": "日",
+          "ecliptic_java_deg": 230.34990964640633,
+          "ecliptic_dart4_deg": 230.34990964640633,
+          "ecliptic_diff_deg": 0.0,
+          "raw_swe_az": 176.9719514210335,
+          "horizon_java_deg": 318.0280485789665,
+          "horizon_dart4_deg": 318.0280485789665,
+          "horizon_diff_deg": 0.0
+        },
+        {
+          "name": "月",
+          "ecliptic_java_deg": 221.3565937395215,
+          "ecliptic_dart4_deg": 221.3565937395215,
+          "ecliptic_diff_deg": 0.0,
+          "raw_swe_az": 167.96940631481243,
+          "horizon_java_deg": 327.03059368518757,
+          "horizon_dart4_deg": 327.03059368518757,
+          "horizon_diff_deg": 0.0
+        },
+        {
+          "name": "水",
+          "ecliptic_java_deg": 205.85320975259856,
+          "ecliptic_dart4_deg": 205.85320975259856,
+          "ecliptic_diff_deg": 0.0,
+          "raw_swe_az": 151.35594907227608,
+          "horizon_java_deg": 343.6440509277239,
+          "horizon_dart4_deg": 343.6440509277239,
+          "horizon_diff_deg": 0.0
+        },
+        {
+          "name": "金",
+          "ecliptic_java_deg": 192.32477097893252,
+          "ecliptic_dart4_deg": 192.32477097893252,
+          "ecliptic_diff_deg": 0.0,
+          "raw_swe_az": 138.1499189936685,
+          "horizon_java_deg": 356.8500810063315,
+          "horizon_dart4_deg": 356.8500810063315,
+          "horizon_diff_deg": 0.0
+        },
+        {
+          "name": "火",
+          "ecliptic_java_deg": 264.40986492053185,
+          "ecliptic_dart4_deg": 264.40986492053185,
+          "ecliptic_diff_deg": 0.0,
+          "raw_swe_az": 213.86603069322905,
+          "horizon_java_deg": 281.13396930677095,
+          "horizon_dart4_deg": 281.13396930677095,
+          "horizon_diff_deg": 0.0
+        },
+        {
+          "name": "木",
+          "ecliptic_java_deg": 198.03204924921215,
+          "ecliptic_dart4_deg": 198.03204924921215,
+          "ecliptic_diff_deg": 0.0,
+          "raw_swe_az": 143.2981948944826,
+          "horizon_java_deg": 351.70180510551745,
+          "horizon_dart4_deg": 351.70180510551745,
+          "horizon_diff_deg": 0.0
+        },
+        {
+          "name": "土",
+          "ecliptic_java_deg": 301.6446682954137,
+          "ecliptic_dart4_deg": 301.6446682954137,
+          "ecliptic_diff_deg": 0.0,
+          "raw_swe_az": 252.09323816687686,
+          "horizon_java_deg": 242.90676183312314,
+          "horizon_dart4_deg": 242.90676183312314,
+          "horizon_diff_deg": 0.0
+        },
+        {
+          "name": "罗",
+          "ecliptic_java_deg": 162.816484818562,
+          "ecliptic_dart4_deg": 162.816484818562,
+          "ecliptic_diff_deg": 0.0,
+          "raw_swe_az": 109.47639408133352,
+          "horizon_java_deg": 25.523605918666476,
+          "horizon_dart4_deg": 25.523605918666476,
+          "horizon_diff_deg": 0.0
+        },
+        {
+          "name": "计",
+          "ecliptic_java_deg": 342.816484818562,
+          "ecliptic_dart4_deg": 342.816484818562,
+          "ecliptic_diff_deg": 0.0,
+          "raw_swe_az": 289.47639408133364,
+          "horizon_java_deg": 205.52360591866636,
+          "horizon_dart4_deg": 205.52360591866636,
+          "horizon_diff_deg": 0.0
+        },
+        {
+          "name": "孛",
+          "ecliptic_java_deg": 55.17415780658189,
+          "ecliptic_dart4_deg": 55.17415780658189,
+          "ecliptic_diff_deg": 0.0,
+          "raw_swe_az": 2.2010325863536195,
+          "horizon_java_deg": 132.79896741364638,
+          "horizon_dart4_deg": 132.79896741364638,
+          "horizon_diff_deg": 0.0
+        },
+        {
+          "name": "气",
+          "ecliptic_java_deg": 145.47668887232794,
+          "ecliptic_dart4_deg": 145.47668887232794,
+          "ecliptic_diff_deg": 0.0,
+          "raw_swe_az": 93.52178481813712,
+          "horizon_java_deg": 41.47821518186288,
+          "horizon_dart4_deg": 41.47821518186288,
+          "horizon_diff_deg": 0.0
+        }
+      ]
+    },
+    {
+      "case": {
+        "name": "shanghai_sample",
+        "y": 2026,
+        "m": 6,
+        "d": 22,
+        "hh": 10,
+        "mm": 30,
+        "lon": 121.47,
+        "lat": 31.23,
+        "mag_shift": 0.0
+      },
+      "jd_ut": 2461213.9375,
+      "rows": [
+        {
+          "name": "日",
+          "ecliptic_java_deg": 223.9625318785953,
+          "ecliptic_dart4_deg": 223.9625318785953,
+          "ecliptic_diff_deg": 0.0,
+          "raw_swe_az": 114.31690794143367,
+          "horizon_java_deg": 20.68309205856633,
+          "horizon_dart4_deg": 20.68309205856633,
+          "horizon_diff_deg": 0.0
+        },
+        {
+          "name": "月",
+          "ecliptic_java_deg": 127.804228834676,
+          "ecliptic_dart4_deg": 127.804228834676,
+          "ecliptic_diff_deg": 0.0,
+          "raw_swe_az": 6.883319241388961,
+          "horizon_java_deg": 128.11668075861104,
+          "horizon_dart4_deg": 128.11668075861104,
+          "horizon_diff_deg": 0.0
+        },
+        {
+          "name": "水",
+          "ecliptic_java_deg": 200.7598817705716,
+          "ecliptic_dart4_deg": 200.7598817705716,
+          "ecliptic_diff_deg": 0.0,
+          "raw_swe_az": 100.64813556090343,
+          "horizon_java_deg": 34.35186443909657,
+          "horizon_dart4_deg": 34.35186443909657,
+          "horizon_diff_deg": 0.0
+        },
+        {
+          "name": "金",
+          "ecliptic_java_deg": 184.5898746550215,
+          "ecliptic_dart4_deg": 184.5898746550215,
+          "ecliptic_diff_deg": 0.0,
+          "raw_swe_az": 91.00512564253506,
+          "horizon_java_deg": 43.99487435746494,
+          "horizon_dart4_deg": 43.99487435746494,
+          "horizon_diff_deg": 0.0
+        },
+        {
+          "name": "火",
+          "ecliptic_java_deg": 259.56910165773115,
+          "ecliptic_dart4_deg": 259.56910165773115,
+          "ecliptic_diff_deg": 0.0,
+          "raw_swe_az": 133.9783404796758,
+          "horizon_java_deg": 1.0216595203241923,
+          "horizon_dart4_deg": 1.0216595203241923,
+          "horizon_diff_deg": 0.0
+        },
+        {
+          "name": "木",
+          "ecliptic_java_deg": 196.65095314992936,
+          "ecliptic_dart4_deg": 196.65095314992936,
+          "ecliptic_diff_deg": 0.0,
+          "raw_swe_az": 98.60424711715177,
+          "horizon_java_deg": 36.39575288284823,
+          "horizon_dart4_deg": 36.39575288284823,
+          "horizon_diff_deg": 0.0
+        },
+        {
+          "name": "土",
+          "ecliptic_java_deg": 301.2376847828564,
+          "ecliptic_dart4_deg": 301.2376847828564,
+          "ecliptic_diff_deg": 0.0,
+          "raw_swe_az": 173.00771769797416,
+          "horizon_java_deg": 321.99228230202584,
+          "horizon_dart4_deg": 321.99228230202584,
+          "horizon_diff_deg": 0.0
+        },
+        {
+          "name": "罗",
+          "ecliptic_java_deg": 163.0785044932453,
+          "ecliptic_dart4_deg": 163.0785044932453,
+          "ecliptic_diff_deg": 0.0,
+          "raw_swe_az": 66.11839127868438,
+          "horizon_java_deg": 68.88160872131562,
+          "horizon_dart4_deg": 68.88160872131562,
+          "horizon_diff_deg": 0.0
+        },
+        {
+          "name": "计",
+          "ecliptic_java_deg": 343.0785044932453,
+          "ecliptic_dart4_deg": 343.0785044932453,
+          "ecliptic_diff_deg": 0.0,
+          "raw_swe_az": 246.11839127868438,
+          "horizon_java_deg": 248.88160872131562,
+          "horizon_dart4_deg": 248.88160872131562,
+          "horizon_diff_deg": 0.0
+        },
+        {
+          "name": "孛",
+          "ecliptic_java_deg": 54.42521430305044,
+          "ecliptic_dart4_deg": 54.42521430305044,
+          "ecliptic_diff_deg": 0.0,
+          "raw_swe_az": 299.89934505589304,
+          "horizon_java_deg": 195.10065494410696,
+          "horizon_dart4_deg": 195.10065494410696,
+          "horizon_diff_deg": 0.0
+        },
+        {
+          "name": "气",
+          "ecliptic_java_deg": 145.24123783026835,
+          "ecliptic_dart4_deg": 145.24123783026835,
+          "ecliptic_diff_deg": 0.0,
+          "raw_swe_az": 37.16773825454766,
+          "horizon_java_deg": 97.83226174545234,
+          "horizon_dart4_deg": 97.83226174545234,
+          "horizon_diff_deg": 0.0
+        }
+      ]
+    },
+    {
+      "case": {
+        "name": "guangzhou_sample",
+        "y": 2026,
+        "m": 6,
+        "d": 22,
+        "hh": 10,
+        "mm": 30,
+        "lon": 113.27,
+        "lat": 23.13,
+        "mag_shift": 0.0
+      },
+      "jd_ut": 2461213.9375,
+      "rows": [
+        {
+          "name": "日",
+          "ecliptic_java_deg": 223.9625318785953,
+          "ecliptic_dart4_deg": 223.9625318785953,
+          "ecliptic_diff_deg": 0.0,
+          "raw_swe_az": 111.82199524967996,
+          "horizon_java_deg": 23.178004750320042,
+          "horizon_dart4_deg": 23.178004750320042,
+          "horizon_diff_deg": 0.0
+        },
+        {
+          "name": "月",
+          "ecliptic_java_deg": 127.804228834676,
+          "ecliptic_dart4_deg": 127.804228834676,
+          "ecliptic_diff_deg": 0.0,
+          "raw_swe_az": 351.66477464918785,
+          "horizon_java_deg": 143.33522535081215,
+          "horizon_dart4_deg": 143.33522535081215,
+          "horizon_diff_deg": 0.0
+        },
+        {
+          "name": "水",
+          "ecliptic_java_deg": 200.7598817705716,
+          "ecliptic_dart4_deg": 200.7598817705716,
+          "ecliptic_diff_deg": 0.0,
+          "raw_swe_az": 101.69368598398796,
+          "horizon_java_deg": 33.30631401601204,
+          "horizon_dart4_deg": 33.30631401601204,
+          "horizon_diff_deg": 0.0
+        },
+        {
+          "name": "金",
+          "ecliptic_java_deg": 184.5898746550215,
+          "ecliptic_dart4_deg": 184.5898746550215,
+          "ecliptic_diff_deg": 0.0,
+          "raw_swe_az": 94.85577805733692,
+          "horizon_java_deg": 40.14422194266308,
+          "horizon_dart4_deg": 40.14422194266308,
+          "horizon_diff_deg": 0.0
+        },
+        {
+          "name": "火",
+          "ecliptic_java_deg": 259.56910165773115,
+          "ecliptic_dart4_deg": 259.56910165773115,
+          "ecliptic_diff_deg": 0.0,
+          "raw_swe_az": 125.22035018221288,
+          "horizon_java_deg": 9.779649817787117,
+          "horizon_dart4_deg": 9.779649817787117,
+          "horizon_diff_deg": 0.0
+        },
+        {
+          "name": "木",
+          "ecliptic_java_deg": 196.65095314992936,
+          "ecliptic_dart4_deg": 196.65095314992936,
+          "ecliptic_diff_deg": 0.0,
+          "raw_swe_az": 100.38311848312924,
+          "horizon_java_deg": 34.61688151687076,
+          "horizon_dart4_deg": 34.61688151687076,
+          "horizon_diff_deg": 0.0
+        },
+        {
+          "name": "土",
+          "ecliptic_java_deg": 301.2376847828564,
+          "ecliptic_dart4_deg": 301.2376847828564,
+          "ecliptic_diff_deg": 0.0,
+          "raw_swe_az": 154.20043523290076,
+          "horizon_java_deg": 340.79956476709924,
+          "horizon_dart4_deg": 340.79956476709924,
+          "horizon_diff_deg": 0.0
+        },
+        {
+          "name": "罗",
+          "ecliptic_java_deg": 163.0785044932453,
+          "ecliptic_dart4_deg": 163.0785044932453,
+          "ecliptic_diff_deg": 0.0,
+          "raw_swe_az": 69.41808196193051,
+          "horizon_java_deg": 65.58191803806949,
+          "horizon_dart4_deg": 65.58191803806949,
+          "horizon_diff_deg": 0.0
+        },
+        {
+          "name": "计",
+          "ecliptic_java_deg": 343.0785044932453,
+          "ecliptic_dart4_deg": 343.0785044932453,
+          "ecliptic_diff_deg": 0.0,
+          "raw_swe_az": 249.4180819619305,
+          "horizon_java_deg": 245.5819180380695,
+          "horizon_dart4_deg": 245.5819180380695,
+          "horizon_diff_deg": 0.0
+        },
+        {
+          "name": "孛",
+          "ecliptic_java_deg": 54.42521430305044,
+          "ecliptic_dart4_deg": 54.42521430305044,
+          "ecliptic_diff_deg": 0.0,
+          "raw_swe_az": 295.7135506328286,
+          "horizon_java_deg": 199.28644936717137,
+          "horizon_dart4_deg": 199.28644936717137,
+          "horizon_diff_deg": 0.0
+        },
+        {
+          "name": "气",
+          "ecliptic_java_deg": 145.24123783026835,
+          "ecliptic_dart4_deg": 145.24123783026835,
+          "ecliptic_diff_deg": 0.0,
+          "raw_swe_az": 30.317710214148235,
+          "horizon_java_deg": 104.68228978585176,
+          "horizon_dart4_deg": 104.68228978585176,
+          "horizon_diff_deg": 0.0
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+name: suiyi_ui
+description: Shared visual system for Suiyi.
+version: 1.0.0
+publish_to: none
+environment:
+  sdk: ^3.9.2
+  flutter: '>=3.35.0'
+dependencies:
+  flutter:
+    sdk: flutter
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+flutter:
+  fonts:
+    - family: KingHwa Old Song
+      fonts:
+        - asset: assets/fonts/KingHwaOldSong-3.0.ttf
+    - family: Suiyi Trigrams
+      fonts:
+        - asset: assets/fonts/SuiyiTrigrams.ttf

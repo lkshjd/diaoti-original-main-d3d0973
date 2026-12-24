@@ -1,0 +1,51 @@
+name: diaoti_flutter
+description: "A new Flutter project."
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.9.2
+
+dependencies:
+  suiyi_ui:
+    path: ../../packages/suiyi_ui
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+  shared_preferences: ^2.3.2
+  flutter_screenutil: ^5.9.0
+  lunar: ^1.7.8
+  tyme: 1.5.0
+  geolocator: ^13.0.2
+  ffi: ^2.1.3
+  path_provider: ^2.1.4
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/六十用神.json
+    - assets/天星用神.json
+    - assets/干支对应.json
+    - assets/星神分类.json
+    - assets/月三奇.json
+    - native/swisseph/ephe/sepl_24.se1
+    - native/swisseph/ephe/sepl_18.se1
+    - native/swisseph/ephe/sepl_12.se1
+    - native/swisseph/ephe/sepl_06.se1
+    - native/swisseph/ephe/sepl_00.se1
+    - native/swisseph/ephe/semo_24.se1
+    - native/swisseph/ephe/semo_18.se1
+    - native/swisseph/ephe/semo_12.se1
+    - native/swisseph/ephe/semo_06.se1
+    - native/swisseph/ephe/semo_00.se1
+    - native/swisseph/ephe/seas_24.se1
+    - native/swisseph/ephe/seas_18.se1
+    - native/swisseph/ephe/seas_12.se1
+    - native/swisseph/ephe/seas_06.se1
+    - native/swisseph/ephe/seas_00.se1
+    - native/swisseph/ephe/seleapsec.txt

@@ -1,0 +1,6793 @@
+[
+  {
+    "title": "甲子化曜",
+    "main_stars": [
+      {
+        "celestial_body": "日",
+        "yao_stars": [
+          "天关"
+        ],
+        "status": "照 照主度"
+      },
+      {
+        "celestial_body": "月",
+        "yao_stars": [
+          "天嗣",
+          "文魁",
+          "天贵",
+          "魁星"
+        ],
+        "status": "照 照主度"
+      },
+      {
+        "celestial_body": "金",
+        "yao_stars": [
+          "催官",
+          "寿元"
+        ],
+        "status": "照 照主度"
+      },
+      {
+        "celestial_body": "水",
+        "yao_stars": [],
+        "status": ""
+      },
+      {
+        "celestial_body": "木",
+        "yao_stars": [
+          "禄神",
+          "福星",
+          "科名",
+          "仁元",
+          "马元",
+          "禄元",
+          "贵元",
+          "地驿",
+          "印星"
+        ],
+        "status": "照 照主度"
+      },
+      {
+        "celestial_body": "火",
+        "yao_stars": [
+          "天禄",
+          "禄勋",
+          "赦文"
+        ],
+        "status": "照 照主度"
+      },
+      {
+        "celestial_body": "土",
+        "yao_stars": [
+          "廕星",
+          "爵星"
+        ],
+        "status": "照 照主度"
+      },
+      {
+        "celestial_body": "气",
+        "yao_stars": [
+          "天印",
+          "官星"
+        ],
+        "status": "照 照主度"
+      },
+      {
+        "celestial_body": "孛",
+        "yao_stars": [],
+        "status": ""
+      },
+      {
+        "celestial_body": "罗",
+        "yao_stars": [
+          "喜神",
+          "文星",
+          "权星"
+        ],
+        "status": "照 照主度"
+      },
+      {
+        "celestial_body": "计",
+        "yao_stars": [
+          "荐元"
+        ],
+        "status": "照 照主度",
+        "note": "（月行壬亥）"
+      }
+    ],
+    "special_notes": [
+      {
+        "key": "暗",
+        "description": "月孛为难忌到 主 度适在 度无涉"
+      },
+      {
+        "key": "耗",
+        "description": "太白吉神化解为用"
+      },
+      {
+        "key": "刑",
+        "description": "辰星为难忌到 主 度适在 度不犯"
+      },
+      {
+        "key": "谢",
+        "description": "计都为仇忌到 主 度适在 度无干"
+      }
+    ]
+  },
+  {
+    "title": "乙丑化曜",
+    "main_stars": [
+      {
+        "celestial_body": "日",
+        "yao_stars": [
+          "印星",
+          "文魁",
+          "天关",
+          "魁星"
+        ],
+        "status": "照 照主度"
+      },
+      {
+        "celestial_body": "月",
+        "yao_stars": [
+          "廕星"
+        ],
+        "status": "照 照主度"
+      },
+      {
+        "celestial_body": "金",
+        "yao_stars": [
+          "福星",
+          "寿元"
+        ],
+        "status": "照 照主度"
+      },
+      {
+        "celestial_body": "水",
+        "yao_stars": [
+          "禄神",
+          "天嗣",
+          "催官",
+          "地驿",
+          "官星",
+          "爵星"
+        ],
+        "status": "照 照主度"
+      },
+      {
+        "celestial_body": "木",
+        "yao_stars": [
+          "科名",
+          "仁元",
+          "马元",
+          "贵元"
+        ],
+        "status": "照 照主度"
+      },
+      {
+        "celestial_body": "火",
+        "yao_stars": [
+          "禄元",
+          "赦文"
+        ],
+        "status": "照 照主度"
+      },
+      {
+        "celestial_body": "土",
+        "yao_stars": [
+          "天贵"
+        ],
+        "status": "照 照主度"
+      },
+      {
+        "celestial_body": "气",
+        "yao_stars": [],
+        "status": ""
+      },
+      {
+        "celestial_body": "孛",
+        "yao_stars": [
+          "天禄",
+          "禄勋"
+        ],
+        "status": "照 照主度"
+      },
+      {
+        "celestial_body": "罗",
+        "yao_stars": [
+          "荐元"
+        ],
+        "status": "照 照主度",
+        "note": "（月行癸子）"
+      },
+      {
+        "celestial_body": "计",
+        "yao_stars": [
+          "喜神",
+          "文星",
+          "天印",
+          "权星"
+        ],
+        "status": "照 照主度"
+      }
+    ],
+    "special_notes": [
+      {
+        "key": "暗",
+        "description": "荧星吉神制化为用"
+      },
+      {
+        "key": "耗",
+        "description": "岁星吉神化解为恩"
+      },
+      {
+        "key": "刑",
+        "description": "紫气为难忌到 主 度适在 度不妨"
+      },
+      {
+        "key": "谢",
+        "description": "罗睺为仇忌到 主 度适在 度不妨"
+      }
+    ]
+  },
+  {
+    "title": "丙寅化曜",
+    "main_stars": [
+      {
+        "celestial_body": "日",
+        "yao_stars": [
+          "催官"
+        ],
+        "status": "照 照主度"
+      },
+      {
+        "celestial_body": "月",
+        "yao_stars": [],
+        "status": ""
+      },
+      {
+        "celestial_body": "金",
+        "yao_stars": [
+          "文星",
+          "地驿"
+        ],
+        "status": "照 照主度"
+      },
+      {
+        "celestial_body": "水",
+        "yao_stars": [
+          "廕星",
+          "禄元",
+          "马元",
+          "赦文",
+          "贵元"
+        ],
+        "status": "照 照主度"
+      },
+      {
+        "celestial_body": "木",
+        "yao_stars": [
+          "天禄",
+          "天关",
+          "爵星",
+          "禄勋",
+          "荐元"
+        ],
+        "status": "照 照主度",
+        "note": "（ 月行丙巳）"
+      },
+      {
+        "celestial_body": "火",
+        "yao_stars": [
+          "印星",
+          "科名",
+          "仁元",
+          "寿元"
+        ],
+        "status": "照 照主度"
+      },
+      {
+        "celestial_body": "土",
+        "yao_stars": [
+          "福星"
+        ],
+        "status": "照 照主度"
+      },
+      {
+        "celestial_body": "气",
+        "yao_stars": [
+          "喜神",
+          "天嗣",
+          "天贵"
+        ],
+        "status": "照 照主度"
+      },
+      {
+        "celestial_body": "孛",
+        "yao_stars": [
+          "权星"
+        ],
+        "status": "照 照主度"
+      },
+      {
+        "celestial_body": "罗",
+        "yao_stars": [
+          "天印",
+          "文魁",
+          "官星",
+          "魁星"
+        ],
+        "status": "照 照主度"
+      },
+      {
+        "celestial_body": "计",
+        "yao_stars": [
+          "禄神"
+        ],
+        "status": "照 照主度"
+      }
+    ],
+    "special_notes": [
+      {
+        "key": "暗",
+        "description": "太白吉神制化为用"
+      },
+      {
+        "key": "耗",
+        "description": "太阴不必躔照 主 度适在 度不犯"
+      },
+      {
+        "key": "刑",
+        "description": "计都为仇忌到 主 度适在 度不犯"
+      },
+      {
+        "key": "谢",
+        "description": "荧星吉神化解为恩"
+      }
+    ]
+  },
+  {
+    "title": "丁卯化曜",
+    "main_stars": [
+      {
+        "celestial_body": "日",
+        "yao_stars": [
+          "禄元"
+        ],
+        "status": "照 照主度"
+      },
+      {
+        "celestial_body": "月",
+        "yao_stars": [
+          "福星",
+          "印星"
+        ],
+        "status": "照 照主度"
+      },
+      {
+        "celestial_body": "金",
+        "yao_stars": [
+          "天禄",
+          "禄勋"
+        ],
+        "status": "照 照主度"
+      },
+      {
+        "celestial_body": "水",
+        "yao_stars": [
+          "喜神",
+          "马元",
+          "天贵",
+          "贵元"
+        ],
+        "status": "照 照主度"
+      },
+      {
+        "celestial_body": "木",
+        "yao_stars": [
+          "天关",
+          "赦文"
+        ],
+        "status": "照 照主度"
+      },
+      {
+        "celestial_body": "火",
+        "yao_stars": [
+          "天印",
+          "文星",
+          "科名",
+          "仁元",
+          "地驿",
+          "寿元",
+          "权星"
+        ],
+        "status": "照 照主度"
+      },
+      {
+        "celestial_body": "土",
+        "yao_stars": [],
+        "status": ""
+      },
+      {
+        "celestial_body": "气",
+        "yao_stars": [
+          "廕星",
+          "爵星",
+          "荐元"
+        ],
+        "status": "照 照主度",
+        "note": "（月行辛酉）"
+      },
+      {
+        "celestial_body": "孛",
+        "yao_stars": [
+          "罗禄神",
+          "催官"
+        ],
+        "status": "照 照主度"
+      },
+      {
+        "celestial_body": "计",
+        "yao_stars": [
+          "天嗣",
+          "文魁",
+          "官星",
+          "魁星"
+        ],
+        "status": "照 照主度"
+      }
+    ],
+    "special_notes": [
+      {
+        "key": "暗",
+        "description": "岁星吉神化解为福"
+      },
+      {
+        "key": "耗",
+        "description": "填星为难忌到 主 度适在 度不犯刑罗睺吉神制化为用"
+      },
+      {
+        "key": "谢",
+        "description": "月孛为难忌到 主 度适在 度不犯"
+      }
+    ]
+  },
+  {
+    "title": "戊辰化曜",
+    "main_stars": [
+      {
+        "celestial_body": "日",
+        "yao_stars": [
+          "天富"
+        ],
+        "status": "照 照主度"
+      },
+      {
+        "celestial_body": "月",
+        "yao_stars": [
+          "喜神"
+        ],
+        "status": "照 照主度"
+      },
+      {
+        "celestial_body": "金",
+        "yao_stars": [
+          "权星",
+          "荐元"
+        ],
+        "status": "照 照主度",
+        "note": "（ 月行丁午）"
+      },
+      {
+        "celestial_body": "水",
+        "yao_stars": [
+          "福星",
+          "禄元",
+          "天关"
+        ],
+        "status": "照 照主度"
+      },
+      {
+        "celestial_body": "木",
+        "yao_stars": [
+          "催官",
+          "马元",
+          "地驿",
+          "寿元",
+          "贵元",
+          "文星"
+        ],
+        "status": "照 照主度"
+      },
+      {
+        "celestial_body": "火",
+        "yao_stars": [
+          "文魁",
+          "魁星"
+        ],
+        "status": "照 照主度"
+      },
+      {
+        "celestial_body": "土",
+        "yao_stars": [
+          "禄神",
+          "天禄",
+          "印星",
+          "科名",
+          "仁元",
+          "禄勋",
+          "赦文"
+        ],
+        "status": "照 照主度"
+      },
+      {
+        "celestial_body": "气",
+        "yao_stars": [],
+        "status": ""
+      },
+      {
+        "celestial_body": "孛",
+        "yao_stars": [
+          "天印",
+          "官星",
+          "爵星"
+        ],
+        "status": "照 照主度"
+      },
+      {
+        "celestial_body": "罗",
+        "yao_stars": [
+          "天嗣",
+          "天贵"
+        ],
+        "status": "照 照主度"
+      },
+      {
+        "celestial_body": "计",
+        "yao_stars": [
+          "廕星"
+        ],
+        "status": "照 照主度"
+      }
+    ],
+    "special_notes": [
+      {
+        "key": "暗",
+        "description": "太阴不必躔照 主 度适在 度无碍"
+      },
+      {
+        "key": "耗",
+        "description": "紫气为难忌到 主 度适在 度不犯"
+      },
+      {
+        "key": "刑",
+        "description": "荧星吉神制化为用"
+      },
+      {
+        "key": "谢",
+        "description": "岁星吉神化解为恩"
+      }
+    ]
+  },
+  {
+    "title": "己巳化曜",
+    "main_stars": [
+      {
+        "celestial_body": "日",
+        "yao_stars": [
+          "禄元"
+        ],
+        "status": "照 照主度"
+      },
+      {
+        "celestial_body": "月",
+        "yao_stars": [
+          "天禄",
+          "禄勋"
+        ],
+        "status": "照 照主度"
+      },
+      {
+        "celestial_body": "金",
+        "yao_stars": [
+          "文魁",
+          "魁星",
+          "赦文",
+          "荐元"
+        ],
+        "status": "照 照主度",
+        "note": "（月行丁午）"
+      },
+      {
+        "celestial_body": "水",
+        "yao_stars": [
+          "天关",
+          "地驿"
+        ],
+        "status": "照 照主度"
+      },
+      {
+        "celestial_body": "木",
+        "yao_stars": [
+          "天印",
+          "爵星",
+          "马元",
+          "寿元",
+          "权星",
+          "贵元"
+        ],
+        "status": "照 照主度"
+      },
+      {
+        "celestial_body": "火",
+        "yao_stars": [
+          "禄神",
+          "天嗣",
+          "官星"
+        ],
+        "status": "照 照主度"
+      },
+      {
+        "celestial_body": "土",
+        "yao_stars": [
+          "喜神",
+          "科名",
+          "仁元"
+        ],
+        "status": "照 照主度"
+      },
+      {
+        "celestial_body": "气",
+        "yao_stars": [
+          "福星",
+          "文星",
+          "催官"
+        ],
+        "status": "照 照主度"
+      },
+      {
+        "celestial_body": "孛",
+        "yao_stars": [],
+        "status": ""
+      },
+      {
+        "celestial_body": "罗",
+        "yao_stars": [
+          "廕星",
+          "印星"
+        ],
+        "status": "照 照主度"
+      },
+      {
+        "celestial_body": "计",
+        "yao_stars": [
+          "天贵"
+        ],
+        "status": "照 照主度"
+      }
+    ],
+    "special_notes": [
+      {
+        "key": "暗",
+        "description": "填星吉神化解为福"
+      },
+      {
+        "key": "耗",
+        "description": "辰星吉神化解为福"
+      },
+      {
+        "key": "刑",
+        "description": "月孛为难忌到 主 度适在 度不犯"
+      },
+      {
+        "key": "谢",
+        "description": "太白吉神化解为恩"
+      }
+    ]
+  },
+  {
+    "title": "庚午化曜",
+    "main_stars": [
+      {
+        "celestial_body": "日",
+        "yao_stars": [
+          "天职"
+        ],
+        "status": "照 照主度"
+      },
+      {
+        "celestial_body": "月",
+        "yao_stars": [
+          "权星"
+        ],
+        "status": "照 照主度"
+      },
+      {
+        "celestial_body": "金",
+        "yao_stars": [
+          "禄神",
+          "天印",
+          "印星",
+          "官星",
+          "科名",
+          "仁元",
+          "喜神",
+          "天关",
+          "地驿"
+        ],
+        "status": "照 照主度"
+      },
+      {
+        "celestial_body": "水",
+        "yao_stars": [
+          "天禄",
+          "文魁",
+          "禄元",
+          "禄勋",
+          "魁星",
+          "文星",
+          "马元",
+          "贵元",
+          "爵星"
+        ],
+        "status": "照 照主度"
+      },
+      {
+        "celestial_body": "木",
+        "yao_stars": [
+          "赦文"
+        ],
+        "status": "照 照主度"
+      },
+      {
+        "celestial_body": "火",
+        "yao_stars": [
+          "廕星",
+          "荐元"
+        ],
+        "status": "照 照主度",
+        "note": "（月行甲寅）"
+      },
+      {
+        "celestial_body": "土",
+        "yao_stars": [
+          "寿元"
+        ],
+        "status": "照 照主度"
+      },
+      {
+        "celestial_body": "气",
+        "yao_stars": [],
+        "status": ""
+      },
+      {
+        "celestial_body": "孛",
+        "yao_stars": [
+          "天嗣",
+          "催官",
+          "天贵"
+        ],
+        "status": "照 照主度"
+      },
+      {
+        "celestial_body": "罗",
+        "yao_stars": [
+          "计福星"
+        ],
+        "status": "照 照主度"
+      }
+    ],
+    "special_notes": [
+      {
+        "key": "暗",
+        "description": "紫气为难忌到 主 度适在 度不犯"
+      },
+      {
+        "key": "耗",
+        "description": "罗睺为难忌到 主 度适在 度不犯"
+      },
+      {
+        "key": "刑",
+        "description": "岁星逢赦不忌"
+      },
+      {
+        "key": "谢",
+        "description": "填星为仇忌到 主 度适在 度不犯"
+      }
+    ]
+  },
+  {
+    "title": "辛未化曜",
+    "main_stars": [
+      {
+        "celestial_body": "日",
+        "yao_stars": [
+          "天官"
+        ],
+        "status": "照 照主度"
+      },
+      {
+        "celestial_body": "月",
+        "yao_stars": [
+          "金科名",
+          "仁元",
+          "禄元",
+          "天关",
+          "赦文"
+        ],
+        "status": "照 照主度"
+      },
+      {
+        "celestial_body": "水",
+        "yao_stars": [
+          "马元",
+          "贵元"
+        ],
+        "status": "照 照主度"
+      },
+      {
+        "celestial_body": "木",
+        "yao_stars": [
+          "喜神",
+          "天嗣",
+          "官星"
+        ],
+        "status": "照 照主度"
+      },
+      {
+        "celestial_body": "火",
+        "yao_stars": [
+          "爵星",
+          "地驿",
+          "天贵"
+        ],
+        "status": "照 照主度"
+      },
+      {
+        "celestial_body": "土",
+        "yao_stars": [
+          "天印",
+          "文星",
+          "催官",
+          "寿元",
+          "权星",
+          "荐元"
+        ],
+        "status": "照 照主度",
+        "note": "（月行己宫）"
+      },
+      {
+        "celestial_body": "气",
+        "yao_stars": [
+          "禄神",
+          "天禄",
+          "禄勋"
+        ],
+        "status": "照 照主度"
+      },
+      {
+        "celestial_body": "孛",
+        "yao_stars": [
+          "廕星",
+          "文魁",
+          "魁星"
+        ],
+        "status": "照 照主度"
+      },
+      {
+        "celestial_body": "罗",
+        "yao_stars": [
+          "福星"
+        ],
+        "status": "照 照主度"
+      },
+      {
+        "celestial_body": "计",
+        "yao_stars": [
+          "印星"
+        ],
+        "status": "照 照主度"
+      }
+    ],
+    "special_notes": [
+      {
+        "key": "暗",
+        "description": "辰星吉神化解为福"
+      },
+      {
+        "key": "耗",
+        "description": "计都为仇忌到 主 度适在 度不犯"
+      },
+      {
+        "key": "刑",
+        "description": "太白吉神化解为恩"
+      },
+      {
+        "key": "谢",
+        "description": "太阴不必躔照 主 度适在 度不犯"
+      }
+    ]
+  },
+  {
+    "title": "壬申化曜",
+    "main_stars": [
+      {
+        "celestial_body": "日",
+        "yao_stars": [
+          "禄神",
+          "文星"
+        ],
+        "status": "照 照主度"
+      },
+      {
+        "celestial_body": "月",
+        "yao_stars": [
+          "天印",
+          "官星",
+          "催官"
+        ],
+        "status": "照 照主度"
+      },
+      {
+        "celestial_body": "金",
+        "yao_stars": [
+          "天嗣",
+          "天贵",
+          "赦文",
+          "寿元"
+        ],
+        "status": "照 照主度"
+      },
+      {
+        "celestial_body": "水",
+        "yao_stars": [
+          "印星",
+          "科名",
+          "仁元",
+          "荐元"
+        ],
+        "status": "照 照主度",
+        "note": "（ 月行庚申）"
+      },
+      {
+        "celestial_body": "木",
+        "yao_stars": [
+          "廕星",
+          "禄元",
+          "地驿",
+          "马元",
+          "贵元"
+        ],
+        "status": "照 照主度"
+      },
+      {
+        "celestial_body": "火",
+        "yao_stars": [
+          "福星"
+        ],
+        "status": "照 照主度"
+      },
+      {
+        "celestial_body": "土",
+        "yao_stars": [
+          "天关",
+          "爵星"
+        ],
+        "status": "照 照主度"
+      },
+      {
+        "celestial_body": "气",
+        "yao_stars": [
+          "权星",
+          "文魁",
+          "魁星"
+        ],
+        "status": "照 照主度"
+      },
+      {
+        "celestial_body": "孛",
+        "yao_stars": [
+          "喜神"
+        ],
+        "status": "照 照主度"
+      },
+      {
+        "celestial_body": "罗",
+        "yao_stars": [
+          "计天禄",
+          "禄勋"
+        ],
+        "status": "照 照主度"
+      }
+    ],
+    "special_notes": [
+      {
+        "key": "暗",
+        "description": "罗睺为仇忌到 主 度适在 度不犯"
+      },
+      {
+        "key": "耗",
+        "description": "月孛为难忌到 主 度适在 度不犯"
+      },
+      {
+        "key": "刑",
+        "description": "填星吉神制化为用"
+      },
+      {
+        "key": "谢",
+        "description": "辰星吉神化解为恩"
+      }
+    ]
+  },
+  {
+    "title": "癸酉化曜",
+    "main_stars": [
+      {
+        "celestial_body": "日",
+        "yao_stars": [
+          "天财"
+        ],
+        "status": "照 照主度"
+      },
+      {
+        "celestial_body": "月",
+        "yao_stars": [
+          "禄神",
+          "文星"
+        ],
+        "status": "照 照主度"
+      },
+      {
+        "celestial_body": "金",
+        "yao_stars": [
+          "廕星",
+          "爵星",
+          "寿元"
+        ],
+        "status": "照 照主度"
+      },
+      {
+        "celestial_body": "水",
+        "yao_stars": [
+          "天印",
+          "科名",
+          "仁元",
+          "地驿",
+          "权星"
+        ],
+        "status": "照 照主度"
+      },
+      {
+        "celestial_body": "木",
+        "yao_stars": [
+          "文魁",
+          "魁星",
+          "马元",
+          "贵元",
+          "天贵"
+        ],
+        "status": "照 照主度"
+      },
+      {
+        "celestial_body": "火",
+        "yao_stars": [
+          "喜神"
+        ],
+        "status": "照 照主度"
+      },
+      {
+        "celestial_body": "土",
+        "yao_stars": [
+          "天嗣",
+          "官星",
+          "禄元",
+          "天关",
+          "赦文"
+        ],
+        "status": "照 照主度"
+      },
+      {
+        "celestial_body": "孛",
+        "yao_stars": [
+          "福星",
+          "印星",
+          "荐元"
+        ],
+        "status": "照 照主度",
+        "note": "（ 月行乙卯）"
+      },
+      {
+        "celestial_body": "罗",
+        "yao_stars": [
+          "天禄",
+          "禄勋"
+        ],
+        "status": "照 照主度"
+      },
+      {
+        "celestial_body": "计",
+        "yao_stars": [
+          "催官"
+        ],
+        "status": "照 照主度"
+      }
+    ],
+    "special_notes": [
+      {
+        "key": "暗",
+        "description": "计都为仇忌到 主 度适在 度不犯"
+      },
+      {
+        "key": "耗",
+        "description": "荧星为仇忌到 主 度适在 度不犯"
+      },
+      {
+        "key": "刑",
+        "description": "太阴吉神化解为福"
+      },
+      {
+        "key": "谢",
+        "description": "紫气为难忌到 主 度适在 度不犯"
+      }
+    ]
+  },
+  {
+    "title": "甲戌化曜",
+    "main_stars": [
+      {
+        "celestial_body": "日",
+        "yao_stars": [
+          "天关"
+        ],
+        "status": "照 照主度"
+      },
+      {
+        "celestial_body": "月",
+        "yao_stars": [
+          "天嗣",
+          "文魁",
+          "天贵",
+          "魁星"
+        ],
+        "status": "照 照主度"
+      },
+      {
+        "celestial_body": "金",
+        "yao_stars": [
+          "催官",
+          "爵星",
+          "地驿"
+        ],
+        "status": "照 照主度"
+      },
+      {
+        "celestial_body": "水",
+        "yao_stars": [
+          "马元",
+          "贵元"
+        ],
+        "status": "照 照主度"
+      },
+      {
+        "celestial_body": "木",
+        "yao_stars": [
+          "禄神",
+          "科名",
+          "仁元",
+          "福星",
+          "印星",
+          "禄元",
+          "赦文"
+        ],
+        "status": "照 照主度"
+      },
+      {
+        "celestial_body": "火",
+        "yao_stars": [
+          "天禄",
+          "禄勋",
+          "寿元"
+        ],
+        "status": "照 照主度"
+      },
+      {
+        "celestial_body": "土",
+        "yao_stars": [
+          "廕星"
+        ],
+        "status": "照 照主度"
+      },
+      {
+        "celestial_body": "气",
+        "yao_stars": [
+          "天印",
+          "官星"
+        ],
+        "status": "照 照主度"
+      },
+      {
+        "celestial_body": "孛",
+        "yao_stars": [],
+        "status": ""
+      },
+      {
+        "celestial_body": "罗",
+        "yao_stars": [
+          "喜神",
+          "文星",
+          "权星"
+        ],
+        "status": "照 照主度"
+      },
+      {
+        "celestial_body": "计",
+        "yao_stars": [
+          "荐元"
+        ],
+        "status": "照 照主度",
+        "note": "（月行壬亥）"
+      }
+    ],
+    "special_notes": [
+      {
+        "key": "暗",
+        "description": "月孛为难忌到 主 度适在 度不犯"
+      },
+      {
+        "key": "耗",
+        "description": "太白吉神化解为恩"
+      },
+      {
+        "key": "刑",
+        "description": "辰星吉神制化为用"
+      },
+      {
+        "key": "谢",
+        "description": "计都为仇忌到 主 度适在 度不犯"
+      }
+    ]
+  },
+  {
+    "title": "乙亥化曜",
+    "main_stars": [
+      {
+        "celestial_body": "日",
+        "yao_stars": [
+          "文魁",
+          "印星",
+          "天关",
+          "魁星"
+        ],
+        "status": "照 照主度"
+      },
+      {
+        "celestial_body": "月",
+        "yao_stars": [
+          "廕星"
+        ],
+        "status": "照 照主度"
+      },
+      {
+        "celestial_body": "金",
+        "yao_stars": [
+          "福星"
+        ],
+        "status": "照 照主度"
+      },
+      {
+        "celestial_body": "水",
+        "yao_stars": [
+          "禄神",
+          "天嗣",
+          "官星",
+          "催官",
+          "马元",
+          "贵元",
+          "赦文"
+        ],
+        "status": "照 照主度"
+      },
+      {
+        "celestial_body": "木",
+        "yao_stars": [
+          "科名",
+          "仁元"
+        ],
+        "status": "照 照主度"
+      },
+      {
+        "celestial_body": "火",
+        "yao_stars": [
+          "禄元",
+          "地驿",
+          "寿元",
+          "爵星"
+        ],
+        "status": "照 照主度"
+      },
+      {
+        "celestial_body": "土",
+        "yao_stars": [
+          "天贵"
+        ],
+        "status": "照 照主度"
+      },
+      {
+        "celestial_body": "气",
+        "yao_stars": [],
+        "status": ""
+      },
+      {
+        "celestial_body": "孛",
+        "yao_stars": [
+          "天禄",
+          "禄勋"
+        ],
+        "status": "照 照主度"
+      },
+      {
+        "celestial_body": "罗",
+        "yao_stars": [
+          "荐元"
+        ],
+        "status": "照 照主度",
+        "note": "（月行癸子）"
+      },
+      {
+        "celestial_body": "计",
+        "yao_stars": [
+          "天印",
+          "喜神",
+          "文星",
+          "权星"
+        ],
+        "status": "照 照主度"
+      }
+    ],
+    "special_notes": [
+      {
+        "key": "暗",
+        "description": "荧星吉神制化为恩"
+      },
+      {
+        "key": "耗",
+        "description": "岁星吉神化解为用"
+      },
+      {
+        "key": "刑",
+        "description": "紫气为难忌到 主 度适在 度不犯"
+      },
+      {
+        "key": "谢",
+        "description": "罗睺为仇忌到 主 度适在 度不犯"
+      }
+    ]
+  },
+  {
+    "title": "丙子化曜",
+    "main_stars": [
+      {
+        "celestial_body": "日",
+        "yao_stars": [
+          "催官"
+        ],
+        "status": "照 照主度"
+      },
+      {
+        "celestial_body": "月",
+        "yao_stars": [],
+        "status": ""
+      },
+      {
+        "celestial_body": "金",
+        "yao_stars": [
+          "文星"
+        ],
+        "status": "照 照主度"
+      },
+      {
+        "celestial_body": "水",
+        "yao_stars": [
+          "廕星",
+          "禄元",
+          "寿星"
+        ],
+        "status": "照 照主度"
+      },
+      {
+        "celestial_body": "火",
+        "yao_stars": [
+          "印星",
+          "科名",
+          "仁元",
+          "赦文"
+        ],
+        "status": "照 照主度"
+      },
+      {
+        "celestial_body": "土",
+        "yao_stars": [
+          "福星",
+          "爵星"
+        ],
+        "status": "照 照主度"
+      },
+      {
+        "celestial_body": "气",
+        "yao_stars": [
+          "喜神",
+          "天嗣",
+          "天贵"
+        ],
+        "status": "照 照主度"
+      },
+      {
+        "celestial_body": "孛",
+        "yao_stars": [
+          "权星"
+        ],
+        "status": "照 照主度"
+      },
+      {
+        "celestial_body": "罗",
+        "yao_stars": [
+          "天印",
+          "文魁",
+          "官星",
+          "魁星"
+        ],
+        "status": "照 照主度"
+      },
+      {
+        "celestial_body": "计",
+        "yao_stars": [
+          "禄神"
+        ],
+        "status": "照 照主度"
+      }
+    ],
+    "special_notes": [
+      {
+        "key": "暗",
+        "description": "太白为仇忌到 主 度适在 度不犯"
+      },
+      {
+        "key": "耗",
+        "description": "太阴不必躔照 主 度适在 度不犯"
+      },
+      {
+        "key": "刑",
+        "description": "计都为仇忌到 主 度适在 度不犯"
+      },
+      {
+        "key": "谢",
+        "description": "荧星吉神化解为恩"
+      }
+    ]
+  },
+  {
+    "title": "丁丑化曜",
+    "main_stars": [
+      {
+        "celestial_body": "日",
+        "yao_stars": [
+          "禄元"
+        ],
+        "status": "照 照主度"
+      },
+      {
+        "celestial_body": "月",
+        "yao_stars": [
+          "福星",
+          "印星"
+        ],
+        "status": "照 照主度"
+      },
+      {
+        "celestial_body": "金",
+        "yao_stars": [
+          "天禄",
+          "禄勋"
+        ],
+        "status": "照 照主度"
+      },
+      {
+        "celestial_body": "水",
+        "yao_stars": [
+          "喜神",
+          "爵星",
+          "地驿",
+          "寿元",
+          "天贵"
+        ],
+        "status": "照 照主度"
+      },
+      {
+        "celestial_body": "木",
+        "yao_stars": [
+          "天关",
+          "马元",
+          "贵元"
+        ],
+        "status": "照 照主度"
+      },
+      {
+        "celestial_body": "火",
+        "yao_stars": [
+          "天印",
+          "文星",
+          "科名",
+          "仁元",
+          "赦文",
+          "权星"
+        ],
+        "status": "照 照主度"
+      },
+      {
+        "celestial_body": "土",
+        "yao_stars": [],
+        "status": ""
+      },
+      {
+        "celestial_body": "气",
+        "yao_stars": [
+          "廕星",
+          "荐元"
+        ],
+        "status": "照 照主度",
+        "note": "（ 月行辛酉）"
+      },
+      {
+        "celestial_body": "孛",
+        "yao_stars": [],
+        "status": ""
+      },
+      {
+        "celestial_body": "罗",
+        "yao_stars": [
+          "禄神",
+          "催官"
+        ],
+        "status": "照 照主度"
+      },
+      {
+        "celestial_body": "计",
+        "yao_stars": [
+          "天嗣",
+          "文魁",
+          "官星",
+          "魁星"
+        ],
+        "status": "照 照主度"
+      }
+    ],
+    "special_notes": [
+      {
+        "key": "暗",
+        "description": "岁星吉神化解为恩"
+      },
+      {
+        "key": "耗",
+        "description": "填星为难忌到 主 度适在 度不犯"
+      },
+      {
+        "key": "刑",
+        "description": "罗睺吉神制化为用"
+      },
+      {
+        "key": "谢",
+        "description": "月孛为难忌到 主 度适在 度不犯"
+      }
+    ]
+  },
+  {
+    "title": "戊寅化曜",
+    "main_stars": [
+      {
+        "celestial_body": "日",
+        "yao_stars": [
+          "天富"
+        ],
+        "status": "照 照主度"
+      },
+      {
+        "celestial_body": "月",
+        "yao_stars": [
+          "喜神"
+        ],
+        "status": "照 照主度"
+      },
+      {
+        "celestial_body": "金",
+        "yao_stars": [
+          "权星",
+          "地驿",
+          "荐元"
+        ],
+        "status": "照 照主度",
+        "note": "（ 月行丁午）"
+      },
+      {
+        "celestial_body": "水",
+        "yao_stars": [
+          "福星",
+          "禄元",
+          "天关",
+          "马元",
+          "赦文",
+          "贵元"
+        ],
+        "status": "照 照主度"
+      },
+      {
+        "celestial_body": "木",
+        "yao_stars": [
+          "催官",
+          "爵星",
+          "文星"
+        ],
+        "status": "照 照主度"
+      },
+      {
+        "celestial_body": "火",
+        "yao_stars": [
+          "文魁",
+          "魁星"
+        ],
+        "status": "照 照主度"
+      },
+      {
+        "celestial_body": "土",
+        "yao_stars": [
+          "禄神",
+          "天禄",
+          "印星",
+          "科名",
+          "仁元",
+          "寿元",
+          "禄勋"
+        ],
+        "status": "照 照主度"
+      },
+      {
+        "celestial_body": "气",
+        "yao_stars": [],
+        "status": ""
+      },
+      {
+        "celestial_body": "孛",
+        "yao_stars": [
+          "天印",
+          "官星"
+        ],
+        "status": "照 照主度"
+      },
+      {
+        "celestial_body": "罗",
+        "yao_stars": [
+          "天嗣",
+          "天贵"
+        ],
+        "status": "照 照主度"
+      },
+      {
+        "celestial_body": "计",
+        "yao_stars": [
+          "廕星"
+        ],
+        "status": "照 照主度"
+      }
+    ],
+    "special_notes": [
+      {
+        "key": "暗",
+        "description": "太阴不必躔照 主 度适在 度无碍"
+      },
+      {
+        "key": "耗",
+        "description": "紫气为难忌到 主 度适在 度不妨"
+      },
+      {
+        "key": "刑",
+        "description": "荧星吉神制化为用"
+      },
+      {
+        "key": "谢",
+        "description": "岁星吉神化解为福"
+      }
+    ]
+  },
+  {
+    "title": "己卯化曜",
+    "main_stars": [
+      {
+        "celestial_body": "日",
+        "yao_stars": [
+          "禄元"
+        ],
+        "status": "照 照主度"
+      },
+      {
+        "celestial_body": "月",
+        "yao_stars": [
+          "天禄",
+          "禄勋"
+        ],
+        "status": "照 照主度"
+      },
+      {
+        "celestial_body": "金",
+        "yao_stars": [
+          "文魁",
+          "魁星",
+          "荐元"
+        ],
+        "status": "照 照主度",
+        "note": "（ 月行丁午）"
+      },
+      {
+        "celestial_body": "水",
+        "yao_stars": [
+          "天关",
+          "马元",
+          "贵元"
+        ],
+        "status": "照 照主度"
+      },
+      {
+        "celestial_body": "木",
+        "yao_stars": [
+          "天印",
+          "赦文",
+          "权星"
+        ],
+        "status": "照 照主度"
+      },
+      {
+        "celestial_body": "火",
+        "yao_stars": [
+          "禄神",
+          "天嗣",
+          "官星",
+          "地驿"
+        ],
+        "status": "照 照主度"
+      },
+      {
+        "celestial_body": "土",
+        "yao_stars": [
+          "喜神",
+          "科名",
+          "仁元",
+          "寿元"
+        ],
+        "status": "照 照主度"
+      },
+      {
+        "celestial_body": "气",
+        "yao_stars": [
+          "福星",
+          "文星",
+          "催官",
+          "爵星"
+        ],
+        "status": "照 照主度"
+      },
+      {
+        "celestial_body": "孛",
+        "yao_stars": [
+          "罗廕星",
+          "印星"
+        ],
+        "status": "照 照主度"
+      },
+      {
+        "celestial_body": "计",
+        "yao_stars": [
+          "天贵"
+        ],
+        "status": "照 照主度"
+      }
+    ],
+    "special_notes": [
+      {
+        "key": "暗",
+        "description": "填星吉神化解为恩"
+      },
+      {
+        "key": "耗",
+        "description": "辰星吉神化解为福"
+      },
+      {
+        "key": "刑",
+        "description": "月孛为难忌到 主 度适在 度不犯"
+      },
+      {
+        "key": "谢",
+        "description": "太白吉神化解为福"
+      }
+    ]
+  },
+  {
+    "title": "庚辰化曜",
+    "main_stars": [
+      {
+        "celestial_body": "日",
+        "yao_stars": [
+          "天职"
+        ],
+        "status": "照 照主度"
+      },
+      {
+        "celestial_body": "月",
+        "yao_stars": [
+          "权星"
+        ],
+        "status": "照 照主度"
+      },
+      {
+        "celestial_body": "金",
+        "yao_stars": [
+          "禄神",
+          "天印",
+          "喜神",
+          "科名",
+          "仁元",
+          "寿元",
+          "官星",
+          "印星",
+          "天关"
+        ],
+        "status": "照 照主度"
+      },
+      {
+        "celestial_body": "水",
+        "yao_stars": [
+          "天禄",
+          "文魁",
+          "禄元",
+          "魁星",
+          "禄勋",
+          "文星"
+        ],
+        "status": "照 照主度"
+      },
+      {
+        "celestial_body": "木",
+        "yao_stars": [
+          "马元",
+          "地驿",
+          "贵元"
+        ],
+        "status": "照 照主度"
+      },
+      {
+        "celestial_body": "火",
+        "yao_stars": [
+          "廕星",
+          "荐元"
+        ],
+        "status": "照 照主度",
+        "note": "（月行甲寅）"
+      },
+      {
+        "celestial_body": "土",
+        "yao_stars": [
+          "赦文"
+        ],
+        "status": "照 照主度"
+      },
+      {
+        "celestial_body": "气",
+        "yao_stars": [],
+        "status": ""
+      },
+      {
+        "celestial_body": "孛",
+        "yao_stars": [
+          "天嗣",
+          "催官",
+          "天贵",
+          "爵星"
+        ],
+        "status": "照 照主度"
+      },
+      {
+        "celestial_body": "罗",
+        "yao_stars": [],
+        "status": ""
+      },
+      {
+        "celestial_body": "计",
+        "yao_stars": [
+          "福星"
+        ],
+        "status": "照 照主度"
+      }
+    ],
+    "special_notes": [
+      {
+        "key": "暗",
+        "description": "紫气为难忌到 主 度适在 度不犯"
+      },
+      {
+        "key": "耗",
+        "description": "罗睺为难忌到 主 度适在 度不犯"
+      },
+      {
+        "key": "刑",
+        "description": "岁星吉神制化为用"
+      },
+      {
+        "key": "谢",
+        "description": "填星逢赦不忌"
+      }
+    ]
+  },
+  {
+    "title": "辛巳化曜",
+    "main_stars": [
+      {
+        "celestial_body": "日",
+        "yao_stars": [
+          "天官"
+        ],
+        "status": "照 照主度"
+      },
+      {
+        "celestial_body": "月",
+        "yao_stars": [],
+        "status": ""
+      },
+      {
+        "celestial_body": "金",
+        "yao_stars": [
+          "科名",
+          "仁元",
+          "禄元",
+          "天关",
+          "寿元",
+          "赦文"
+        ],
+        "status": "照 照主度"
+      },
+      {
+        "celestial_body": "水",
+        "yao_stars": [
+          "地驿"
+        ],
+        "status": "照 照主度"
+      },
+      {
+        "celestial_body": "木",
+        "yao_stars": [
+          "喜神",
+          "天嗣",
+          "官星",
+          "爵星",
+          "马元",
+          "贵元"
+        ],
+        "status": "照 照主度"
+      },
+      {
+        "celestial_body": "火",
+        "yao_stars": [
+          "天贵"
+        ],
+        "status": "照 照主度"
+      },
+      {
+        "celestial_body": "土",
+        "yao_stars": [
+          "天印",
+          "文星",
+          "催官",
+          "权星",
+          "荐元"
+        ],
+        "status": "照 照主度",
+        "note": "（月行巳宫）"
+      },
+      {
+        "celestial_body": "气",
+        "yao_stars": [
+          "禄神",
+          "天禄",
+          "禄勋"
+        ],
+        "status": "照 照主度"
+      },
+      {
+        "celestial_body": "孛",
+        "yao_stars": [
+          "廕星",
+          "文魁",
+          "魁星"
+        ],
+        "status": "照 照主度"
+      },
+      {
+        "celestial_body": "罗",
+        "yao_stars": [
+          "福星"
+        ],
+        "status": "照 照主度"
+      },
+      {
+        "celestial_body": "计",
+        "yao_stars": [
+          "印星"
+        ],
+        "status": "照 照主度"
+      }
+    ],
+    "special_notes": [
+      {
+        "key": "暗",
+        "description": "辰星为仇忌到 主 度适在 度不妨"
+      },
+      {
+        "key": "耗",
+        "description": "计都为仇忌到 主 度适在 度无干"
+      },
+      {
+        "key": "刑",
+        "description": "太白吉神化解为福"
+      },
+      {
+        "key": "谢",
+        "description": "太阴不必躔照 主 度适在 度不碍"
+      }
+    ]
+  },
+  {
+    "title": "壬午化曜",
+    "main_stars": [
+      {
+        "celestial_body": "日",
+        "yao_stars": [
+          "禄神",
+          "文星"
+        ],
+        "status": "照 照主度"
+      },
+      {
+        "celestial_body": "月",
+        "yao_stars": [
+          "天印",
+          "官星",
+          "催官"
+        ],
+        "status": "照 照主度"
+      },
+      {
+        "celestial_body": "金",
+        "yao_stars": [
+          "天嗣",
+          "天贵",
+          "地驿"
+        ],
+        "status": "照 照主度"
+      },
+      {
+        "celestial_body": "水",
+        "yao_stars": [
+          "印星",
+          "科名",
+          "仁元",
+          "爵星",
+          "马元",
+          "贵元",
+          "荐元"
+        ],
+        "status": "照 照主度",
+        "note": "（月行庚申）"
+      },
+      {
+        "celestial_body": "木",
+        "yao_stars": [
+          "廕星",
+          "禄元",
+          "寿元",
+          "赦文"
+        ],
+        "status": "照 照主度"
+      },
+      {
+        "celestial_body": "火",
+        "yao_stars": [
+          "福星"
+        ],
+        "status": "照 照主度"
+      },
+      {
+        "celestial_body": "土",
+        "yao_stars": [
+          "天关"
+        ],
+        "status": "照 照主度"
+      },
+      {
+        "celestial_body": "气",
+        "yao_stars": [
+          "权星",
+          "文魁",
+          "魁星"
+        ],
+        "status": "照 照主度"
+      },
+      {
+        "celestial_body": "孛",
+        "yao_stars": [
+          "喜神"
+        ],
+        "status": "照 照主度"
+      },
+      {
+        "celestial_body": "罗",
+        "yao_stars": [],
+        "status": ""
+      },
+      {
+        "celestial_body": "计",
+        "yao_stars": [
+          "天禄",
+          "禄勋"
+        ],
+        "status": "照 照主度"
+      }
+    ],
+    "special_notes": [
+      {
+        "key": "暗",
+        "description": "罗睺为难忌到 主 度适在 度无涉"
+      },
+      {
+        "key": "耗",
+        "description": "月孛为仇忌到 主 度适在 度不犯"
+      },
+      {
+        "key": "刑",
+        "description": "填星为难忌到 主 度适在 度无干"
+      },
+      {
+        "key": "谢",
+        "description": "辰星吉神化解为恩"
+      }
+    ]
+  },
+  {
+    "title": "癸未化曜",
+    "main_stars": [
+      {
+        "celestial_body": "日",
+        "yao_stars": [
+          "天财"
+        ],
+        "status": "照 照主度"
+      },
+      {
+        "celestial_body": "月",
+        "yao_stars": [
+          "禄神",
+          "文星"
+        ],
+        "status": "照 照主度"
+      },
+      {
+        "celestial_body": "金",
+        "yao_stars": [
+          "廕星",
+          "赦文"
+        ],
+        "status": "照 照主度"
+      },
+      {
+        "celestial_body": "水",
+        "yao_stars": [
+          "天印",
+          "科名",
+          "仁元",
+          "马元",
+          "贵元",
+          "权星"
+        ],
+        "status": "照 照主度"
+      },
+      {
+        "celestial_body": "木",
+        "yao_stars": [
+          "文魁",
+          "魁星",
+          "寿元",
+          "天贵"
+        ],
+        "status": "照 照主度"
+      },
+      {
+        "celestial_body": "火",
+        "yao_stars": [
+          "喜神",
+          "爵星",
+          "地驿"
+        ],
+        "status": "照 照主度"
+      },
+      {
+        "celestial_body": "土",
+        "yao_stars": [
+          "天嗣",
+          "官星",
+          "禄元",
+          "天关"
+        ],
+        "status": "照 照主度"
+      },
+      {
+        "celestial_body": "气",
+        "yao_stars": [],
+        "status": ""
+      },
+      {
+        "celestial_body": "孛",
+        "yao_stars": [
+          "福星",
+          "印星",
+          "荐元"
+        ],
+        "status": "照 照主度",
+        "note": "（月行乙卯）"
+      },
+      {
+        "celestial_body": "罗",
+        "yao_stars": [
+          "天禄",
+          "禄勋"
+        ],
+        "status": "照 照主度"
+      },
+      {
+        "celestial_body": "计",
+        "yao_stars": [
+          "催官"
+        ],
+        "status": "照 照主度"
+      }
+    ],
+    "special_notes": [
+      {
+        "key": "暗",
+        "description": "计都为仇忌到 主 度适在 度无碍"
+      },
+      {
+        "key": "耗",
+        "description": "荧星吉神化解为福"
+      },
+      {
+        "key": "刑",
+        "description": "太阴吉神化解为用"
+      },
+      {
+        "key": "谢",
+        "description": "紫气为难忌到 主 度适在 度不犯"
+      }
+    ]
+  },
+  {
+    "title": "甲申化曜",
+    "main_stars": [
+      {
+        "celestial_body": "日",
+        "yao_stars": [
+          "天关"
+        ],
+        "status": "照 照主度"
+      },
+      {
+        "celestial_body": "月",
+        "yao_stars": [
+          "天嗣",
+          "文魁",
+          "魁星",
+          "天贵"
+        ],
+        "status": "照 照主度"
+      },
+      {
+        "celestial_body": "金",
+        "yao_stars": [
+          "催官",
+          "赦文"
+        ],
+        "status": "照 照主度"
+      },
+      {
+        "celestial_body": "水",
+        "yao_stars": [
+          "寿元"
+        ],
+        "status": "照 照主度"
+      },
+      {
+        "celestial_body": "木",
+        "yao_stars": [
+          "禄神",
+          "印星",
+          "福星",
+          "科名",
+          "仁元",
+          "马元",
+          "禄元",
+          "贵元",
+          "地驿"
+        ],
+        "status": "照 照主度"
+      },
+      {
+        "celestial_body": "火",
+        "yao_stars": [
+          "天禄",
+          "禄勋"
+        ],
+        "status": "照 照主度"
+      },
+      {
+        "celestial_body": "土",
+        "yao_stars": [
+          "廕星",
+          "爵星"
+        ],
+        "status": "照 照主度"
+      },
+      {
+        "celestial_body": "气",
+        "yao_stars": [
+          "天印",
+          "官星"
+        ],
+        "status": "照 照主度"
+      },
+      {
+        "celestial_body": "孛",
+        "yao_stars": [],
+        "status": ""
+      },
+      {
+        "celestial_body": "罗",
+        "yao_stars": [
+          "喜神",
+          "文星",
+          "权星"
+        ],
+        "status": "照 照主度"
+      },
+      {
+        "celestial_body": "计",
+        "yao_stars": [
+          "荐元"
+        ],
+        "status": "照 照主度",
+        "note": "（月行壬亥）"
+      }
+    ],
+    "special_notes": [
+      {
+        "key": "耗",
+        "description": "太白吉神化解为用"
+      },
+      {
+        "key": "刑",
+        "description": "辰星为难忌到 主 度适在 度无碍"
+      },
+      {
+        "key": "谢",
+        "description": "计都为仇忌到 主 度适在 度不犯"
+      }
+    ]
+  },
+  {
+    "title": "乙酉化曜",
+    "main_stars": [
+      {
+        "celestial_body": "日",
+        "yao_stars": [
+          "文魁",
+          "印星",
+          "天关",
+          "魁星"
+        ],
+        "status": "照 照主度"
+      },
+      {
+        "celestial_body": "月",
+        "yao_stars": [
+          "廕星"
+        ],
+        "status": "照 照主度"
+      },
+      {
+        "celestial_body": "金",
+        "yao_stars": [
+          "福星",
+          "爵星"
+        ],
+        "status": "照 照主度"
+      },
+      {
+        "celestial_body": "水",
+        "yao_stars": [
+          "禄神",
+          "天嗣",
+          "官星",
+          "催官",
+          "地驿",
+          "寿元"
+        ],
+        "status": "照 照主度"
+      },
+      {
+        "celestial_body": "木",
+        "yao_stars": [
+          "科名",
+          "仁元",
+          "马元",
+          "贵元"
+        ],
+        "status": "照 照主度"
+      },
+      {
+        "celestial_body": "火",
+        "yao_stars": [
+          "禄元"
+        ],
+        "status": "照 照主度"
+      },
+      {
+        "celestial_body": "土",
+        "yao_stars": [
+          "赦文",
+          "天贵"
+        ],
+        "status": "照 照主度"
+      },
+      {
+        "celestial_body": "气",
+        "yao_stars": [],
+        "status": ""
+      },
+      {
+        "celestial_body": "孛",
+        "yao_stars": [
+          "天禄",
+          "禄勋"
+        ],
+        "status": "照 照主度"
+      },
+      {
+        "celestial_body": "罗",
+        "yao_stars": [
+          "荐元"
+        ],
+        "status": "照 照主度",
+        "note": "（月行癸子）"
+      },
+      {
+        "celestial_body": "计",
+        "yao_stars": [
+          "喜神",
+          "文星",
+          "天印",
+          "权星"
+        ],
+        "status": "照 照主度"
+      }
+    ],
+    "special_notes": [
+      {
+        "key": "暗",
+        "description": "荧星为仇忌到 主 度适在 度无干"
+      },
+      {
+        "key": "耗",
+        "description": "岁星吉神化解为福"
+      },
+      {
+        "key": "刑",
+        "description": "紫气为难忌到 主 度适在 度无涉"
+      },
+      {
+        "key": "谢",
+        "description": "罗睺为仇忌到 主 度适在 度不犯"
+      }
+    ]
+  },
+  {
+    "title": "丙戌化曜",
+    "main_stars": [
+      {
+        "celestial_body": "日",
+        "yao_stars": [
+          "催官"
+        ],
+        "status": "照 照主度"
+      },
+      {
+        "celestial_body": "月",
+        "yao_stars": [
+          "金文星",
+          "爵星",
+          "地驿"
+        ],
+        "status": "照 照主度"
+      },
+      {
+        "celestial_body": "水",
+        "yao_stars": [
+          "廕星",
+          "禄元",
+          "马元",
+          "贵元"
+        ],
+        "status": "照 照主度"
+      },
+      {
+        "celestial_body": "木",
+        "yao_stars": [
+          "天禄",
+          "天关",
+          "赦文",
+          "禄勋",
+          "荐元"
+        ],
+        "status": "照 照主度",
+        "note": "（月行丙巳）"
+      },
+      {
+        "celestial_body": "火",
+        "yao_stars": [
+          "印星",
+          "科名",
+          "仁元"
+        ],
+        "status": "照 照主度"
+      },
+      {
+        "celestial_body": "土",
+        "yao_stars": [
+          "福星",
+          "寿元"
+        ],
+        "status": "照 照主度"
+      },
+      {
+        "celestial_body": "气",
+        "yao_stars": [
+          "喜神",
+          "天嗣",
+          "天贵"
+        ],
+        "status": "照 照主度"
+      },
+      {
+        "celestial_body": "孛",
+        "yao_stars": [
+          "催官"
+        ],
+        "status": "照 照主度"
+      },
+      {
+        "celestial_body": "罗",
+        "yao_stars": [
+          "天印",
+          "文魁",
+          "官星",
+          "魁星"
+        ],
+        "status": "照 照主度"
+      },
+      {
+        "celestial_body": "计",
+        "yao_stars": [
+          "禄神"
+        ],
+        "status": "照 照主度"
+      }
+    ],
+    "special_notes": [
+      {
+        "key": "暗",
+        "description": "太白吉神化解为福"
+      },
+      {
+        "key": "耗",
+        "description": "太阴不必躔照 主 度适在 度不犯"
+      },
+      {
+        "key": "刑",
+        "description": "计都为仇忌到 主 度适在 度无涉"
+      },
+      {
+        "key": "谢",
+        "description": "荧星吉神化解为福"
+      }
+    ]
+  },
+  {
+    "title": "丁亥化曜",
+    "main_stars": [
+      {
+        "celestial_body": "日",
+        "yao_stars": [
+          "禄元"
+        ],
+        "status": "照 照主度"
+      },
+      {
+        "celestial_body": "月",
+        "yao_stars": [
+          "福星",
+          "印星"
+        ],
+        "status": "照 照主度"
+      },
+      {
+        "celestial_body": "金",
+        "yao_stars": [
+          "天禄",
+          "禄勋"
+        ],
+        "status": "照 照主度"
+      },
+      {
+        "celestial_body": "水",
+        "yao_stars": [
+          "喜神",
+          "马元",
+          "天贵",
+          "贵元",
+          "赦文"
+        ],
+        "status": "照 照主度"
+      },
+      {
+        "celestial_body": "木",
+        "yao_stars": [
+          "天关"
+        ],
+        "status": "照 照主度"
+      },
+      {
+        "celestial_body": "火",
+        "yao_stars": [
+          "天印",
+          "文星",
+          "科名",
+          "仁元",
+          "爵星",
+          "地驿",
+          "权星"
+        ],
+        "status": "照 照主度"
+      },
+      {
+        "celestial_body": "土",
+        "yao_stars": [
+          "寿元"
+        ],
+        "status": "照 照主度"
+      },
+      {
+        "celestial_body": "气",
+        "yao_stars": [
+          "廕星",
+          "荐元"
+        ],
+        "status": "照 照主度",
+        "note": "（ 月行辛酉）"
+      },
+      {
+        "celestial_body": "罗",
+        "yao_stars": [
+          "禄神",
+          "催官"
+        ],
+        "status": "照 照主度"
+      },
+      {
+        "celestial_body": "计",
+        "yao_stars": [
+          "天嗣",
+          "文魁",
+          "官星",
+          "魁星"
+        ],
+        "status": "照 照主度"
+      }
+    ],
+    "special_notes": [
+      {
+        "key": "暗",
+        "description": "岁星吉神制化为用"
+      },
+      {
+        "key": "耗",
+        "description": "填星为仇忌到 主 度适在 度无碍"
+      },
+      {
+        "key": "刑",
+        "description": "罗睺吉神制化为用"
+      },
+      {
+        "key": "谢",
+        "description": "月孛为难忌到 主 度适在 度不犯"
+      }
+    ]
+  },
+  {
+    "title": "戊子化曜",
+    "main_stars": [
+      {
+        "celestial_body": "日",
+        "yao_stars": [
+          "天富"
+        ],
+        "status": "照 照主度"
+      },
+      {
+        "celestial_body": "月",
+        "yao_stars": [
+          "喜神"
+        ],
+        "status": "照 照主度"
+      },
+      {
+        "celestial_body": "金",
+        "yao_stars": [
+          "权星",
+          "荐元"
+        ],
+        "status": "照 照主度",
+        "note": "（月行丁午）"
+      },
+      {
+        "celestial_body": "水",
+        "yao_stars": [
+          "福星",
+          "禄元",
+          "天关"
+        ],
+        "status": "照 照主度"
+      },
+      {
+        "celestial_body": "木",
+        "yao_stars": [
+          "催官",
+          "马元",
+          "地驿",
+          "贵元",
+          "文星"
+        ],
+        "status": "照 照主度"
+      },
+      {
+        "celestial_body": "火",
+        "yao_stars": [
+          "文魁",
+          "魁星",
+          "寿元",
+          "赦文"
+        ],
+        "status": "照 照主度"
+      },
+      {
+        "celestial_body": "土",
+        "yao_stars": [
+          "禄神",
+          "天禄",
+          "印星",
+          "科名",
+          "仁元",
+          "爵星",
+          "禄勋"
+        ],
+        "status": "照 照主度"
+      },
+      {
+        "celestial_body": "气",
+        "yao_stars": [],
+        "status": ""
+      },
+      {
+        "celestial_body": "孛",
+        "yao_stars": [
+          "天印",
+          "官星"
+        ],
+        "status": "照 照主度"
+      },
+      {
+        "celestial_body": "罗",
+        "yao_stars": [
+          "天嗣",
+          "天贵"
+        ],
+        "status": "照 照主度"
+      },
+      {
+        "celestial_body": "计",
+        "yao_stars": [
+          "廕星"
+        ],
+        "status": "照 照主度"
+      }
+    ],
+    "special_notes": [
+      {
+        "key": "暗",
+        "description": "太阴不必躔照 主 度适在 度不妨"
+      },
+      {
+        "key": "耗",
+        "description": "紫气为难忌到 主 度适在 度无涉"
+      },
+      {
+        "key": "刑",
+        "description": "荧星吉神化解为恩"
+      },
+      {
+        "key": "谢",
+        "description": "岁星吉神化解为恩"
+      }
+    ]
+  },
+  {
+    "title": "己丑化曜",
+    "main_stars": [
+      {
+        "celestial_body": "日",
+        "yao_stars": [
+          "禄元"
+        ],
+        "status": "照 照主度"
+      },
+      {
+        "celestial_body": "月",
+        "yao_stars": [
+          "天禄",
+          "禄勋"
+        ],
+        "status": "照 照主度"
+      },
+      {
+        "celestial_body": "金",
+        "yao_stars": [
+          "文魁",
+          "魁星",
+          "荐元"
+        ],
+        "status": "照 照主度",
+        "note": "（ 月行丁午）"
+      },
+      {
+        "celestial_body": "水",
+        "yao_stars": [
+          "天关",
+          "爵星",
+          "地驿"
+        ],
+        "status": "照 照主度"
+      },
+      {
+        "celestial_body": "木",
+        "yao_stars": [
+          "天印",
+          "马元",
+          "权星",
+          "贵元"
+        ],
+        "status": "照 照主度"
+      },
+      {
+        "celestial_body": "火",
+        "yao_stars": [
+          "禄神",
+          "天嗣",
+          "官星",
+          "寿元",
+          "赦文"
+        ],
+        "status": "照 照主度"
+      },
+      {
+        "celestial_body": "土",
+        "yao_stars": [
+          "喜神",
+          "科名",
+          "仁元"
+        ],
+        "status": "照 照主度"
+      },
+      {
+        "celestial_body": "气",
+        "yao_stars": [
+          "福星",
+          "文星",
+          "催官"
+        ],
+        "status": "照 照主度"
+      },
+      {
+        "celestial_body": "孛",
+        "yao_stars": [],
+        "status": ""
+      },
+      {
+        "celestial_body": "罗",
+        "yao_stars": [
+          "廕星",
+          "印星"
+        ],
+        "status": "照 照主度"
+      },
+      {
+        "celestial_body": "计",
+        "yao_stars": [
+          "天贵"
+        ],
+        "status": "照 照主度"
+      }
+    ],
+    "special_notes": [
+      {
+        "key": "暗",
+        "description": "填星吉神化解为福"
+      },
+      {
+        "key": "耗",
+        "description": "辰星吉神化解为恩"
+      },
+      {
+        "key": "刑",
+        "description": "月孛为难忌到 主 度适在 度不犯"
+      },
+      {
+        "key": "谢",
+        "description": "太白吉神化解为福"
+      }
+    ]
+  },
+  {
+    "title": "庚寅化曜",
+    "main_stars": [
+      {
+        "celestial_body": "日",
+        "yao_stars": [
+          "天职"
+        ],
+        "status": "照 照主度"
+      },
+      {
+        "celestial_body": "月",
+        "yao_stars": [
+          "权星"
+        ],
+        "status": "照 照主度"
+      },
+      {
+        "celestial_body": "金",
+        "yao_stars": [
+          "禄神",
+          "天印",
+          "喜神",
+          "科名",
+          "仁元",
+          "天关",
+          "官星",
+          "印星",
+          "地驿"
+        ],
+        "status": "照 照主度"
+      },
+      {
+        "celestial_body": "水",
+        "yao_stars": [
+          "天禄",
+          "马元",
+          "贵元",
+          "禄元",
+          "禄勋",
+          "文魁",
+          "文星",
+          "魁星",
+          "赦文"
+        ],
+        "status": "照 照主度"
+      },
+      {
+        "celestial_body": "木",
+        "yao_stars": [
+          "爵星",
+          "寿元"
+        ],
+        "status": "照 照主度"
+      },
+      {
+        "celestial_body": "土",
+        "yao_stars": [
+          "气"
+        ],
+        "status": ""
+      },
+      {
+        "celestial_body": "孛",
+        "yao_stars": [
+          "天嗣",
+          "催官",
+          "天贵"
+        ],
+        "status": "照 照主度"
+      },
+      {
+        "celestial_body": "罗",
+        "yao_stars": [
+          "计福星"
+        ],
+        "status": "照 照主度"
+      }
+    ],
+    "special_notes": [
+      {
+        "key": "暗",
+        "description": "紫气为难忌到 主 度适在 度无干"
+      },
+      {
+        "key": "耗",
+        "description": "罗睺为难忌到 主 度适在 度不犯"
+      },
+      {
+        "key": "刑",
+        "description": "岁星吉神制化为用"
+      },
+      {
+        "key": "谢",
+        "description": "填星为难忌到 主 度适在 度无涉"
+      }
+    ]
+  },
+  {
+    "title": "辛卯化曜",
+    "main_stars": [
+      {
+        "celestial_body": "日",
+        "yao_stars": [
+          "天官"
+        ],
+        "status": "照 照主度"
+      },
+      {
+        "celestial_body": "月",
+        "yao_stars": [],
+        "status": ""
+      },
+      {
+        "celestial_body": "金",
+        "yao_stars": [
+          "科名",
+          "仁元",
+          "禄元",
+          "天关"
+        ],
+        "status": "照 照主度"
+      },
+      {
+        "celestial_body": "水",
+        "yao_stars": [
+          "马元",
+          "贵元"
+        ],
+        "status": "照 照主度"
+      },
+      {
+        "celestial_body": "木",
+        "yao_stars": [
+          "喜神",
+          "天嗣",
+          "官星",
+          "寿元",
+          "赦文"
+        ],
+        "status": "照 照主度"
+      },
+      {
+        "celestial_body": "火",
+        "yao_stars": [
+          "地驿",
+          "天贵"
+        ],
+        "status": "照 照主度"
+      },
+      {
+        "celestial_body": "土",
+        "yao_stars": [
+          "天印",
+          "文星",
+          "催官",
+          "权星",
+          "荐元"
+        ],
+        "status": "照 照主度",
+        "note": "（月行巳宫）"
+      },
+      {
+        "celestial_body": "气",
+        "yao_stars": [
+          "禄神",
+          "天禄",
+          "爵星",
+          "禄勋"
+        ],
+        "status": "照 照主度"
+      },
+      {
+        "celestial_body": "孛",
+        "yao_stars": [
+          "廕星",
+          "文魁",
+          "魁星"
+        ],
+        "status": "照 照主度"
+      },
+      {
+        "celestial_body": "罗",
+        "yao_stars": [
+          "福星"
+        ],
+        "status": "照 照主度"
+      },
+      {
+        "celestial_body": "计",
+        "yao_stars": [
+          "印星"
+        ],
+        "status": "照 照主度"
+      }
+    ],
+    "special_notes": [
+      {
+        "key": "暗",
+        "description": "荧星吉神制化为用"
+      },
+      {
+        "key": "耗",
+        "description": "计都为仇忌到 主 度适在 度不犯"
+      },
+      {
+        "key": "刑",
+        "description": "太白吉神化解为恩"
+      },
+      {
+        "key": "谢",
+        "description": "太阴不必躔照 主 度适在 度无涉"
+      }
+    ]
+  },
+  {
+    "title": "壬辰化曜",
+    "main_stars": [
+      {
+        "celestial_body": "日",
+        "yao_stars": [
+          "禄神",
+          "文星"
+        ],
+        "status": "照 照主度"
+      },
+      {
+        "celestial_body": "月",
+        "yao_stars": [
+          "天印",
+          "官星",
+          "催官"
+        ],
+        "status": "照 照主度"
+      },
+      {
+        "celestial_body": "金",
+        "yao_stars": [
+          "天嗣",
+          "天贵"
+        ],
+        "status": "照 照主度"
+      },
+      {
+        "celestial_body": "水",
+        "yao_stars": [
+          "印星",
+          "科名",
+          "仁元",
+          "寿元",
+          "荐元"
+        ],
+        "status": "照 照主度",
+        "note": "（ 月行庚申）"
+      },
+      {
+        "celestial_body": "木",
+        "yao_stars": [
+          "廕星",
+          "禄元",
+          "马元",
+          "地驿",
+          "贵元"
+        ],
+        "status": "照 照主度"
+      },
+      {
+        "celestial_body": "火",
+        "yao_stars": [
+          "福星"
+        ],
+        "status": "照 照主度"
+      },
+      {
+        "celestial_body": "土",
+        "yao_stars": [
+          "天关",
+          "赦文"
+        ],
+        "status": "照 照主度"
+      },
+      {
+        "celestial_body": "气",
+        "yao_stars": [
+          "权星",
+          "文魁",
+          "魁星"
+        ],
+        "status": "照 照主度"
+      },
+      {
+        "celestial_body": "孛",
+        "yao_stars": [
+          "喜神",
+          "爵星"
+        ],
+        "status": "照 照主度"
+      },
+      {
+        "celestial_body": "罗",
+        "yao_stars": [],
+        "status": ""
+      },
+      {
+        "celestial_body": "计",
+        "yao_stars": [
+          "天禄",
+          "禄勋"
+        ],
+        "status": "照 照主度"
+      }
+    ],
+    "special_notes": [
+      {
+        "key": "暗",
+        "description": "罗睺为难忌到 主 度适在 度无干"
+      },
+      {
+        "key": "耗",
+        "description": "月孛吉神制化为用"
+      },
+      {
+        "key": "刑",
+        "description": "填星吉神制化为用"
+      },
+      {
+        "key": "谢",
+        "description": "辰星吉神化解为恩"
+      }
+    ]
+  },
+  {
+    "title": "癸巳化曜",
+    "main_stars": [
+      {
+        "celestial_body": "日",
+        "yao_stars": [
+          "天财"
+        ],
+        "status": "照 照主度"
+      },
+      {
+        "celestial_body": "月",
+        "yao_stars": [
+          "禄神",
+          "文星"
+        ],
+        "status": "照 照主度"
+      },
+      {
+        "celestial_body": "水",
+        "yao_stars": [
+          "天印",
+          "科名",
+          "仁元",
+          "地驿",
+          "寿元",
+          "权星"
+        ],
+        "status": "照 照主度"
+      },
+      {
+        "celestial_body": "木",
+        "yao_stars": [
+          "文魁",
+          "魁星",
+          "爵星",
+          "马元",
+          "贵元",
+          "天贵"
+        ],
+        "status": "照 照主度"
+      },
+      {
+        "celestial_body": "火",
+        "yao_stars": [
+          "喜神"
+        ],
+        "status": "照 照主度"
+      },
+      {
+        "celestial_body": "土",
+        "yao_stars": [
+          "天嗣",
+          "官星",
+          "禄元",
+          "天关"
+        ],
+        "status": "照 照主度"
+      },
+      {
+        "celestial_body": "气",
+        "yao_stars": [],
+        "status": ""
+      },
+      {
+        "celestial_body": "孛",
+        "yao_stars": [
+          "福星",
+          "印星",
+          "荐元"
+        ],
+        "status": "照 照主度",
+        "note": "（ 月行乙卯）"
+      },
+      {
+        "celestial_body": "罗",
+        "yao_stars": [
+          "天禄",
+          "禄勋"
+        ],
+        "status": "照 照主度"
+      },
+      {
+        "celestial_body": "计",
+        "yao_stars": [
+          "催官"
+        ],
+        "status": "照 照主度"
+      }
+    ],
+    "special_notes": [
+      {
+        "key": "暗",
+        "description": "计都为仇忌到 主 度适在 度无涉"
+      },
+      {
+        "key": "耗",
+        "description": "荧星为仇忌到 主 度适在 度不犯"
+      },
+      {
+        "key": "刑",
+        "description": "太阴吉神化解为福"
+      },
+      {
+        "key": "谢",
+        "description": "紫气为难忌到 主 度适在 度无干"
+      }
+    ]
+  },
+  {
+    "title": "甲午化曜",
+    "main_stars": [
+      {
+        "celestial_body": "日",
+        "yao_stars": [
+          "天关"
+        ],
+        "status": "照 照主度"
+      },
+      {
+        "celestial_body": "月",
+        "yao_stars": [
+          "天嗣",
+          "文魁",
+          "天贵",
+          "魁星"
+        ],
+        "status": "照 照主度"
+      },
+      {
+        "celestial_body": "金",
+        "yao_stars": [
+          "地驿",
+          "催官",
+          "寿元"
+        ],
+        "status": "照 照主度"
+      },
+      {
+        "celestial_body": "水",
+        "yao_stars": [
+          "贵元",
+          "马元",
+          "爵星"
+        ],
+        "status": "照 照主度"
+      },
+      {
+        "celestial_body": "木",
+        "yao_stars": [
+          "禄神",
+          "福星",
+          "科名",
+          "仁元",
+          "禄元",
+          "印星",
+          "赦文"
+        ],
+        "status": "照 照主度"
+      },
+      {
+        "celestial_body": "火",
+        "yao_stars": [
+          "天禄",
+          "禄勋"
+        ],
+        "status": "照 照主度"
+      },
+      {
+        "celestial_body": "土",
+        "yao_stars": [
+          "廕星"
+        ],
+        "status": "照 照主度"
+      },
+      {
+        "celestial_body": "气",
+        "yao_stars": [
+          "天印",
+          "官星"
+        ],
+        "status": "照 照主度"
+      },
+      {
+        "celestial_body": "孛",
+        "yao_stars": [
+          "罗喜神",
+          "文星",
+          "权星"
+        ],
+        "status": "照 照主度"
+      },
+      {
+        "celestial_body": "计",
+        "yao_stars": [
+          "荐元"
+        ],
+        "status": "照 照主度",
+        "note": "（月行壬亥）"
+      }
+    ],
+    "special_notes": [
+      {
+        "key": "暗",
+        "description": "月孛为难忌到 主 度适在 度无干"
+      },
+      {
+        "key": "耗",
+        "description": "太白吉神化解为福"
+      },
+      {
+        "key": "刑",
+        "description": "辰星吉神化解为恩"
+      },
+      {
+        "key": "谢",
+        "description": "计都为仇忌到 主 度适在 度不妨"
+      }
+    ]
+  },
+  {
+    "title": "乙未化曜",
+    "main_stars": [
+      {
+        "celestial_body": "日",
+        "yao_stars": [
+          "文魁",
+          "印星",
+          "魁星",
+          "天关"
+        ],
+        "status": "照 照主度"
+      },
+      {
+        "celestial_body": "月",
+        "yao_stars": [
+          "廕星"
+        ],
+        "status": "照 照主度"
+      },
+      {
+        "celestial_body": "金",
+        "yao_stars": [
+          "福星",
+          "寿元",
+          "赦文"
+        ],
+        "status": "照 照主度"
+      },
+      {
+        "celestial_body": "水",
+        "yao_stars": [
+          "禄神",
+          "天嗣",
+          "马元",
+          "催官",
+          "贵元",
+          "官星"
+        ],
+        "status": "照 照主度"
+      },
+      {
+        "celestial_body": "木",
+        "yao_stars": [
+          "科名",
+          "仁元"
+        ],
+        "status": "照 照主度"
+      },
+      {
+        "celestial_body": "火",
+        "yao_stars": [
+          "禄元",
+          "爵星",
+          "地驿"
+        ],
+        "status": "照 照主度"
+      },
+      {
+        "celestial_body": "土",
+        "yao_stars": [
+          "天贵"
+        ],
+        "status": "照 照主度"
+      },
+      {
+        "celestial_body": "气",
+        "yao_stars": [],
+        "status": ""
+      },
+      {
+        "celestial_body": "孛",
+        "yao_stars": [
+          "天禄",
+          "禄勋"
+        ],
+        "status": "照 照主度"
+      },
+      {
+        "celestial_body": "罗",
+        "yao_stars": [
+          "荐元"
+        ],
+        "status": "照 照主度",
+        "note": "（月行癸子）"
+      },
+      {
+        "celestial_body": "计",
+        "yao_stars": [
+          "喜神",
+          "文星",
+          "天印",
+          "权星"
+        ],
+        "status": "照 照主度"
+      }
+    ],
+    "special_notes": [
+      {
+        "key": "暗",
+        "description": "荧星吉神化解为福"
+      },
+      {
+        "key": "耗",
+        "description": "岁星吉神化解为用"
+      },
+      {
+        "key": "刑",
+        "description": "紫气为难忌到 主 度适在 度无碍"
+      },
+      {
+        "key": "谢",
+        "description": "罗睺为仇忌到 主 度适在 度不妨"
+      }
+    ]
+  },
+  {
+    "title": "丙申化曜",
+    "main_stars": [
+      {
+        "celestial_body": "日",
+        "yao_stars": [
+          "催官"
+        ],
+        "status": "照 照主度"
+      },
+      {
+        "celestial_body": "月",
+        "yao_stars": [],
+        "status": ""
+      },
+      {
+        "celestial_body": "金",
+        "yao_stars": [
+          "文星",
+          "赦文"
+        ],
+        "status": "照 照主度"
+      },
+      {
+        "celestial_body": "水",
+        "yao_stars": [
+          "廕星",
+          "禄元"
+        ],
+        "status": "照 照主度"
+      },
+      {
+        "celestial_body": "木",
+        "yao_stars": [
+          "天禄",
+          "天关",
+          "贵元",
+          "马元",
+          "地驿",
+          "禄勋",
+          "荐元"
+        ],
+        "status": "照 照主度",
+        "note": "（ 月行丙巳）"
+      },
+      {
+        "celestial_body": "火",
+        "yao_stars": [
+          "印星",
+          "科名",
+          "仁元",
+          "寿元"
+        ],
+        "status": "照 照主度"
+      },
+      {
+        "celestial_body": "土",
+        "yao_stars": [
+          "福星",
+          "爵星"
+        ],
+        "status": "照 照主度"
+      },
+      {
+        "celestial_body": "气",
+        "yao_stars": [
+          "喜神",
+          "天嗣",
+          "天贵"
+        ],
+        "status": "照 照主度"
+      },
+      {
+        "celestial_body": "孛",
+        "yao_stars": [
+          "权星"
+        ],
+        "status": "照 照主度"
+      },
+      {
+        "celestial_body": "罗",
+        "yao_stars": [
+          "天印",
+          "文魁",
+          "官星",
+          "魁星"
+        ],
+        "status": "照 照主度"
+      },
+      {
+        "celestial_body": "计",
+        "yao_stars": [
+          "禄神"
+        ],
+        "status": "照 照主度"
+      }
+    ],
+    "special_notes": [
+      {
+        "key": "暗",
+        "description": "太白吉神制化为用"
+      },
+      {
+        "key": "耗",
+        "description": "太阴不必躔照 主 度适在 度无碍"
+      },
+      {
+        "key": "刑",
+        "description": "计都为仇忌到 主 度适在 度不犯"
+      },
+      {
+        "key": "谢",
+        "description": "荧星吉神化解为恩"
+      }
+    ]
+  },
+  {
+    "title": "丁酉化曜",
+    "main_stars": [
+      {
+        "celestial_body": "日",
+        "yao_stars": [
+          "禄元"
+        ],
+        "status": "照 照主度"
+      },
+      {
+        "celestial_body": "月",
+        "yao_stars": [
+          "福星",
+          "印星"
+        ],
+        "status": "照 照主度"
+      },
+      {
+        "celestial_body": "金",
+        "yao_stars": [
+          "天禄",
+          "爵星",
+          "禄勋"
+        ],
+        "status": "照 照主度"
+      },
+      {
+        "celestial_body": "水",
+        "yao_stars": [
+          "喜神",
+          "地驿",
+          "天贵"
+        ],
+        "status": "照 照主度"
+      },
+      {
+        "celestial_body": "木",
+        "yao_stars": [
+          "天关",
+          "马元",
+          "贵元"
+        ],
+        "status": "照 照主度"
+      },
+      {
+        "celestial_body": "火",
+        "yao_stars": [
+          "天印",
+          "文星",
+          "科名",
+          "仁元",
+          "寿元",
+          "权星"
+        ],
+        "status": "照 照主度"
+      },
+      {
+        "celestial_body": "土",
+        "yao_stars": [
+          "赦文"
+        ],
+        "status": "照 照主度"
+      },
+      {
+        "celestial_body": "气",
+        "yao_stars": [
+          "廕星",
+          "荐元"
+        ],
+        "status": "照 照主度",
+        "note": "（月行辛酉）"
+      },
+      {
+        "celestial_body": "孛",
+        "yao_stars": [
+          "罗禄神",
+          "催官"
+        ],
+        "status": "照 照主度"
+      },
+      {
+        "celestial_body": "计",
+        "yao_stars": [
+          "天嗣",
+          "文魁",
+          "魁星"
+        ],
+        "status": "照 照主度"
+      }
+    ],
+    "special_notes": [
+      {
+        "key": "暗",
+        "description": "岁星吉神化解为福"
+      },
+      {
+        "key": "耗",
+        "description": "填星逢赦不忌"
+      },
+      {
+        "key": "刑",
+        "description": "罗睺吉神制化为用"
+      },
+      {
+        "key": "谢",
+        "description": "月孛为难忌到 主 度适在 度不犯"
+      }
+    ]
+  },
+  {
+    "title": "戊戌化曜",
+    "main_stars": [
+      {
+        "celestial_body": "日",
+        "yao_stars": [
+          "天富"
+        ],
+        "status": "照 照主度"
+      },
+      {
+        "celestial_body": "月",
+        "yao_stars": [
+          "喜神"
+        ],
+        "status": "照 照主度"
+      },
+      {
+        "celestial_body": "金",
+        "yao_stars": [
+          "权星",
+          "爵星",
+          "地驿",
+          "荐元"
+        ],
+        "status": "照 照主度",
+        "note": "（月行丁午）"
+      },
+      {
+        "celestial_body": "水",
+        "yao_stars": [
+          "福星",
+          "禄元",
+          "天关",
+          "马元",
+          "贵元"
+        ],
+        "status": "照 照主度"
+      },
+      {
+        "celestial_body": "木",
+        "yao_stars": [
+          "催官",
+          "寿元",
+          "文星",
+          "赦文"
+        ],
+        "status": "照 照主度"
+      },
+      {
+        "celestial_body": "火",
+        "yao_stars": [
+          "文魁",
+          "魁星"
+        ],
+        "status": "照 照主度"
+      },
+      {
+        "celestial_body": "土",
+        "yao_stars": [
+          "禄神",
+          "天禄",
+          "印星",
+          "禄勋",
+          "科名",
+          "仁元"
+        ],
+        "status": "照 照主度"
+      },
+      {
+        "celestial_body": "气",
+        "yao_stars": [],
+        "status": ""
+      },
+      {
+        "celestial_body": "孛",
+        "yao_stars": [
+          "天印",
+          "官星"
+        ],
+        "status": "照 照主度"
+      },
+      {
+        "celestial_body": "罗",
+        "yao_stars": [
+          "天嗣",
+          "天贵"
+        ],
+        "status": "照 照主度"
+      },
+      {
+        "celestial_body": "计",
+        "yao_stars": [
+          "廕星"
+        ],
+        "status": "照 照主度"
+      }
+    ],
+    "special_notes": [
+      {
+        "key": "暗",
+        "description": "太阴吉神化解为福耗紫气为难忌到 主 度适在 度无涉"
+      },
+      {
+        "key": "刑",
+        "description": "荧星吉神制化为用"
+      },
+      {
+        "key": "谢",
+        "description": "岁星吉神化解为恩"
+      }
+    ]
+  },
+  {
+    "title": "己亥化曜",
+    "main_stars": [
+      {
+        "celestial_body": "日",
+        "yao_stars": [
+          "禄元"
+        ],
+        "status": "照 照主度"
+      },
+      {
+        "celestial_body": "月",
+        "yao_stars": [
+          "天禄",
+          "禄勋"
+        ],
+        "status": "照 照主度"
+      },
+      {
+        "celestial_body": "金",
+        "yao_stars": [
+          "文魁",
+          "魁星",
+          "荐元"
+        ],
+        "status": "照 照主度",
+        "note": "（ 月行丁午）"
+      },
+      {
+        "celestial_body": "水",
+        "yao_stars": [
+          "天关",
+          "贵元",
+          "马元",
+          "赦文"
+        ],
+        "status": "照 照主度"
+      },
+      {
+        "celestial_body": "木",
+        "yao_stars": [
+          "天印",
+          "寿元",
+          "权星"
+        ],
+        "status": "照 照主度"
+      },
+      {
+        "celestial_body": "火",
+        "yao_stars": [
+          "禄神",
+          "天嗣",
+          "官星",
+          "地驿",
+          "爵星",
+          "赦文"
+        ],
+        "status": "照 照主度"
+      },
+      {
+        "celestial_body": "土",
+        "yao_stars": [
+          "喜神",
+          "科名",
+          "仁元"
+        ],
+        "status": "照 照主度"
+      },
+      {
+        "celestial_body": "气",
+        "yao_stars": [
+          "福星",
+          "文星",
+          "催官"
+        ],
+        "status": "照 照主度"
+      },
+      {
+        "celestial_body": "孛",
+        "yao_stars": [],
+        "status": ""
+      },
+      {
+        "celestial_body": "罗",
+        "yao_stars": [
+          "廕星",
+          "印星"
+        ],
+        "status": "照 照主度"
+      },
+      {
+        "celestial_body": "计",
+        "yao_stars": [
+          "天贵"
+        ],
+        "status": "照 照主度"
+      }
+    ],
+    "special_notes": [
+      {
+        "key": "暗",
+        "description": "填星吉神化解为福"
+      },
+      {
+        "key": "耗",
+        "description": "辰星吉神化解为福"
+      },
+      {
+        "key": "刑",
+        "description": "月孛为难忌到 主 度适在 度无碍"
+      },
+      {
+        "key": "谢",
+        "description": "太白吉神化解为福"
+      }
+    ]
+  },
+  {
+    "title": "庚子化曜",
+    "main_stars": [
+      {
+        "celestial_body": "日",
+        "yao_stars": [
+          "天职"
+        ],
+        "status": "照 照主度"
+      },
+      {
+        "celestial_body": "月",
+        "yao_stars": [
+          "权星"
+        ],
+        "status": "照 照主度"
+      },
+      {
+        "celestial_body": "金",
+        "yao_stars": [
+          "禄神",
+          "天印",
+          "喜神",
+          "科名",
+          "仁元",
+          "天关",
+          "官星",
+          "印星"
+        ],
+        "status": "照 照主度"
+      },
+      {
+        "celestial_body": "水",
+        "yao_stars": [
+          "天禄",
+          "文魁",
+          "文星",
+          "魁星",
+          "禄勋",
+          "禄元"
+        ],
+        "status": "照 照主度"
+      },
+      {
+        "celestial_body": "木",
+        "yao_stars": [
+          "马元",
+          "地驿",
+          "贵元"
+        ],
+        "status": "照 照主度"
+      },
+      {
+        "celestial_body": "火",
+        "yao_stars": [
+          "廕星",
+          "赦文",
+          "荐元"
+        ],
+        "status": "照 照主度",
+        "note": "（月行甲寅）"
+      },
+      {
+        "celestial_body": "土",
+        "yao_stars": [
+          "寿元",
+          "爵星"
+        ],
+        "status": "照 照主度"
+      },
+      {
+        "celestial_body": "气",
+        "yao_stars": [],
+        "status": ""
+      },
+      {
+        "celestial_body": "孛",
+        "yao_stars": [
+          "天嗣",
+          "催官",
+          "天贵"
+        ],
+        "status": "照 照主度"
+      },
+      {
+        "celestial_body": "罗",
+        "yao_stars": [],
+        "status": ""
+      },
+      {
+        "celestial_body": "计",
+        "yao_stars": [
+          "福星"
+        ],
+        "status": "照 照主度"
+      }
+    ],
+    "special_notes": [
+      {
+        "key": "暗",
+        "description": "紫气为难忌到 主 度适在 度无干"
+      },
+      {
+        "key": "耗",
+        "description": "罗睺为难忌到 主 度适在 度不犯"
+      },
+      {
+        "key": "刑",
+        "description": "岁星吉神制化为用"
+      },
+      {
+        "key": "谢",
+        "description": "填星吉神制化为用"
+      }
+    ]
+  },
+  {
+    "title": "辛丑化曜",
+    "main_stars": [
+      {
+        "celestial_body": "日",
+        "yao_stars": [
+          "天官"
+        ],
+        "status": "照 照主度"
+      },
+      {
+        "celestial_body": "月",
+        "yao_stars": [
+          "金科名",
+          "仁元",
+          "禄元",
+          "天关"
+        ],
+        "status": "照 照主度"
+      },
+      {
+        "celestial_body": "水",
+        "yao_stars": [
+          "爵星",
+          "地驿"
+        ],
+        "status": "照 照主度"
+      },
+      {
+        "celestial_body": "木",
+        "yao_stars": [
+          "喜神",
+          "天嗣",
+          "官星",
+          "马元",
+          "贵元"
+        ],
+        "status": "照 照主度"
+      },
+      {
+        "celestial_body": "火",
+        "yao_stars": [
+          "赦文",
+          "天贵"
+        ],
+        "status": "照 照主度"
+      },
+      {
+        "celestial_body": "土",
+        "yao_stars": [
+          "天印",
+          "文星",
+          "催官",
+          "寿元",
+          "权星",
+          "荐元"
+        ],
+        "status": "照 照主度",
+        "note": "（月行巳宫）"
+      },
+      {
+        "celestial_body": "气",
+        "yao_stars": [
+          "禄神",
+          "天禄",
+          "禄勋"
+        ],
+        "status": "照 照主度"
+      },
+      {
+        "celestial_body": "孛",
+        "yao_stars": [
+          "廕星",
+          "文魁",
+          "魁星"
+        ],
+        "status": "照 照主度"
+      },
+      {
+        "celestial_body": "计",
+        "yao_stars": [
+          "印星"
+        ],
+        "status": "照 照主度"
+      }
+    ],
+    "special_notes": [
+      {
+        "key": "暗",
+        "description": "辰星吉神化解为福"
+      },
+      {
+        "key": "耗",
+        "description": "计都为仇忌到 主 度适在 度无碍"
+      },
+      {
+        "key": "刑",
+        "description": "太白吉神化解为恩"
+      },
+      {
+        "key": "谢",
+        "description": "太阴不必躔照 主 度适在 度不犯"
+      }
+    ]
+  },
+  {
+    "title": "壬寅化曜",
+    "main_stars": [
+      {
+        "celestial_body": "日",
+        "yao_stars": [
+          "禄神",
+          "文星"
+        ],
+        "status": "照 照主度"
+      },
+      {
+        "celestial_body": "月",
+        "yao_stars": [
+          "天印",
+          "官星",
+          "催官"
+        ],
+        "status": "照 照主度"
+      },
+      {
+        "celestial_body": "金",
+        "yao_stars": [
+          "天嗣",
+          "天贵",
+          "地驿",
+          "寿元"
+        ],
+        "status": "照 照主度"
+      },
+      {
+        "celestial_body": "水",
+        "yao_stars": [
+          "印星",
+          "科名",
+          "仁元",
+          "马元",
+          "赦文",
+          "贵元",
+          "荐元"
+        ],
+        "status": "照 照主度",
+        "note": "（ 月行庚申）"
+      },
+      {
+        "celestial_body": "木",
+        "yao_stars": [
+          "廕星",
+          "禄元",
+          "爵星"
+        ],
+        "status": "照 照主度"
+      },
+      {
+        "celestial_body": "火",
+        "yao_stars": [
+          "福星"
+        ],
+        "status": "照 照主度"
+      },
+      {
+        "celestial_body": "土",
+        "yao_stars": [
+          "天关"
+        ],
+        "status": "照 照主度"
+      },
+      {
+        "celestial_body": "气",
+        "yao_stars": [
+          "权星",
+          "文魁",
+          "魁星"
+        ],
+        "status": "照 照主度"
+      },
+      {
+        "celestial_body": "孛",
+        "yao_stars": [
+          "喜神"
+        ],
+        "status": "照 照主度"
+      },
+      {
+        "celestial_body": "罗",
+        "yao_stars": [
+          "计天禄",
+          "禄勋"
+        ],
+        "status": "照 照主度"
+      }
+    ],
+    "special_notes": [
+      {
+        "key": "暗",
+        "description": "罗睺为难忌到 主 度适在 度不妨"
+      },
+      {
+        "key": "耗",
+        "description": "月孛为仇忌到 主 度适在 度无碍"
+      },
+      {
+        "key": "刑",
+        "description": "填星为仇忌到 主 度适在 度无干"
+      },
+      {
+        "key": "谢",
+        "description": "辰星吉神化解为恩"
+      }
+    ]
+  },
+  {
+    "title": "癸卯化曜",
+    "main_stars": [
+      {
+        "celestial_body": "日",
+        "yao_stars": [
+          "天财"
+        ],
+        "status": "照 照主度"
+      },
+      {
+        "celestial_body": "月",
+        "yao_stars": [
+          "禄神",
+          "文星"
+        ],
+        "status": "照 照主度"
+      },
+      {
+        "celestial_body": "金",
+        "yao_stars": [
+          "廕星",
+          "寿元"
+        ],
+        "status": "照 照主度"
+      },
+      {
+        "celestial_body": "水",
+        "yao_stars": [
+          "天印",
+          "科名",
+          "仁元",
+          "马元",
+          "权星",
+          "贵元"
+        ],
+        "status": "照 照主度"
+      },
+      {
+        "celestial_body": "木",
+        "yao_stars": [
+          "文魁",
+          "赦文",
+          "魁星",
+          "天贵"
+        ],
+        "status": "照 照主度"
+      },
+      {
+        "celestial_body": "火",
+        "yao_stars": [
+          "喜神",
+          "地驿"
+        ],
+        "status": "照 照主度"
+      },
+      {
+        "celestial_body": "土",
+        "yao_stars": [
+          "天嗣",
+          "官星",
+          "禄元",
+          "天关"
+        ],
+        "status": "照 照主度"
+      },
+      {
+        "celestial_body": "气",
+        "yao_stars": [
+          "爵星"
+        ],
+        "status": "照 照主度"
+      },
+      {
+        "celestial_body": "孛",
+        "yao_stars": [
+          "福星",
+          "印星",
+          "荐元"
+        ],
+        "status": "照 照主度",
+        "note": "（月行乙卯）"
+      },
+      {
+        "celestial_body": "罗",
+        "yao_stars": [
+          "天禄",
+          "禄勋"
+        ],
+        "status": "照 照主度"
+      },
+      {
+        "celestial_body": "计",
+        "yao_stars": [
+          "催官"
+        ],
+        "status": "照 照主度"
+      }
+    ],
+    "special_notes": [
+      {
+        "key": "暗",
+        "description": "计都为仇忌到 主 度适在 度不忌"
+      },
+      {
+        "key": "耗",
+        "description": "荧星吉神化解为用"
+      },
+      {
+        "key": "刑",
+        "description": "太阴吉神化解为用"
+      },
+      {
+        "key": "谢",
+        "description": "紫气为仇忌到 主 度适在 度无干"
+      }
+    ]
+  },
+  {
+    "title": "甲辰化曜",
+    "main_stars": [
+      {
+        "celestial_body": "日",
+        "yao_stars": [
+          "天关"
+        ],
+        "status": "照 照主度"
+      },
+      {
+        "celestial_body": "月",
+        "yao_stars": [
+          "天嗣",
+          "文魁",
+          "天贵",
+          "魁星"
+        ],
+        "status": "照 照主度"
+      },
+      {
+        "celestial_body": "金",
+        "yao_stars": [
+          "催官"
+        ],
+        "status": "照 照主度"
+      },
+      {
+        "celestial_body": "水",
+        "yao_stars": [],
+        "status": ""
+      },
+      {
+        "celestial_body": "木",
+        "yao_stars": [
+          "禄神",
+          "福星",
+          "印星",
+          "科名",
+          "仁元",
+          "禄元",
+          "马元",
+          "贵元",
+          "地驿"
+        ],
+        "status": "照 照主度"
+      },
+      {
+        "celestial_body": "火",
+        "yao_stars": [
+          "天禄",
+          "禄勋",
+          "寿元"
+        ],
+        "status": "照 照主度"
+      },
+      {
+        "celestial_body": "气",
+        "yao_stars": [
+          "天印",
+          "官星"
+        ],
+        "status": "照 照主度"
+      },
+      {
+        "celestial_body": "孛",
+        "yao_stars": [
+          "爵星"
+        ],
+        "status": "照 照主度"
+      },
+      {
+        "celestial_body": "罗",
+        "yao_stars": [
+          "喜神",
+          "文星",
+          "权星"
+        ],
+        "status": "照 照主度"
+      },
+      {
+        "celestial_body": "计",
+        "yao_stars": [
+          "荐元"
+        ],
+        "status": "照 照主度",
+        "note": "（月行壬亥）"
+      }
+    ],
+    "special_notes": [
+      {
+        "key": "暗",
+        "description": "月孛为仇忌到 主 度适在 度不犯"
+      },
+      {
+        "key": "耗",
+        "description": "太白为仇忌到 主 度适在 度无碍"
+      },
+      {
+        "key": "刑",
+        "description": "辰星为难忌到 主 度适在 度不妨"
+      },
+      {
+        "key": "谢",
+        "description": "计都为仇忌到 主 度适在 度无干"
+      }
+    ]
+  },
+  {
+    "title": "乙巳化曜",
+    "main_stars": [
+      {
+        "celestial_body": "日",
+        "yao_stars": [
+          "天关",
+          "文魁",
+          "印星",
+          "魁星"
+        ],
+        "status": "照 照主度"
+      },
+      {
+        "celestial_body": "月",
+        "yao_stars": [
+          "廕星"
+        ],
+        "status": "照 照主度"
+      },
+      {
+        "celestial_body": "金",
+        "yao_stars": [
+          "福星",
+          "赦文"
+        ],
+        "status": "照 照主度"
+      },
+      {
+        "celestial_body": "水",
+        "yao_stars": [
+          "禄神",
+          "天嗣",
+          "官星",
+          "催官",
+          "地驿"
+        ],
+        "status": "照 照主度"
+      },
+      {
+        "celestial_body": "木",
+        "yao_stars": [
+          "科名",
+          "仁元",
+          "马元",
+          "贵元",
+          "爵星"
+        ],
+        "status": "照 照主度"
+      },
+      {
+        "celestial_body": "火",
+        "yao_stars": [
+          "禄元",
+          "寿元"
+        ],
+        "status": "照 照主度"
+      },
+      {
+        "celestial_body": "土",
+        "yao_stars": [
+          "天贵"
+        ],
+        "status": "照 照主度"
+      },
+      {
+        "celestial_body": "气",
+        "yao_stars": [],
+        "status": ""
+      },
+      {
+        "celestial_body": "孛",
+        "yao_stars": [
+          "天禄",
+          "禄勋"
+        ],
+        "status": "照 照主度"
+      },
+      {
+        "celestial_body": "罗",
+        "yao_stars": [
+          "荐元"
+        ],
+        "status": "照 照主度",
+        "note": "（月行癸子）"
+      },
+      {
+        "celestial_body": "计",
+        "yao_stars": [
+          "喜神",
+          "文星",
+          "天印",
+          "权星"
+        ],
+        "status": "照 照主度"
+      }
+    ],
+    "special_notes": [
+      {
+        "key": "暗",
+        "description": "荧星吉神制化为用"
+      },
+      {
+        "key": "耗",
+        "description": "岁星吉神化解为恩"
+      },
+      {
+        "key": "刑",
+        "description": "紫气为难忌到 主 度适在 度无涉"
+      },
+      {
+        "key": "谢",
+        "description": "罗睺为仇忌到 主 度适在 度不碍"
+      }
+    ]
+  },
+  {
+    "title": "丙午化曜",
+    "main_stars": [
+      {
+        "celestial_body": "日",
+        "yao_stars": [
+          "催官"
+        ],
+        "status": "照 照主度"
+      },
+      {
+        "celestial_body": "月",
+        "yao_stars": [],
+        "status": ""
+      },
+      {
+        "celestial_body": "金",
+        "yao_stars": [
+          "文星",
+          "地驿"
+        ],
+        "status": "照 照主度"
+      },
+      {
+        "celestial_body": "水",
+        "yao_stars": [
+          "廕星",
+          "禄元",
+          "寿元",
+          "爵星",
+          "马元",
+          "贵元"
+        ],
+        "status": "照 照主度"
+      },
+      {
+        "celestial_body": "木",
+        "yao_stars": [
+          "天禄",
+          "天关",
+          "禄勋",
+          "赦文",
+          "荐元"
+        ],
+        "status": "照 照主度",
+        "note": "（月行丙巳）"
+      },
+      {
+        "celestial_body": "火",
+        "yao_stars": [
+          "印星",
+          "科名",
+          "仁元"
+        ],
+        "status": "照 照主度"
+      },
+      {
+        "celestial_body": "土",
+        "yao_stars": [
+          "福星"
+        ],
+        "status": "照 照主度"
+      },
+      {
+        "celestial_body": "气",
+        "yao_stars": [
+          "喜神",
+          "天嗣",
+          "天贵"
+        ],
+        "status": "照 照主度"
+      },
+      {
+        "celestial_body": "孛",
+        "yao_stars": [
+          "权星"
+        ],
+        "status": "照 照主度"
+      },
+      {
+        "celestial_body": "罗",
+        "yao_stars": [
+          "天印",
+          "文魁",
+          "官星",
+          "魁星"
+        ],
+        "status": "照 照主度"
+      },
+      {
+        "celestial_body": "计",
+        "yao_stars": [
+          "禄神"
+        ],
+        "status": "照 照主度"
+      }
+    ],
+    "special_notes": [
+      {
+        "key": "暗",
+        "description": "太白吉神制化为用"
+      },
+      {
+        "key": "耗",
+        "description": "太阴不必躔照 主 度适在 度无妨"
+      },
+      {
+        "key": "刑",
+        "description": "计都为仇忌到 主 度适在 度不犯"
+      },
+      {
+        "key": "谢",
+        "description": "荧星吉神化解为福"
+      }
+    ]
+  },
+  {
+    "title": "丁未化曜",
+    "main_stars": [
+      {
+        "celestial_body": "日",
+        "yao_stars": [
+          "禄元"
+        ],
+        "status": "照 照主度"
+      },
+      {
+        "celestial_body": "月",
+        "yao_stars": [
+          "福星",
+          "印星"
+        ],
+        "status": "照 照主度"
+      },
+      {
+        "celestial_body": "金",
+        "yao_stars": [
+          "天禄",
+          "禄勋",
+          "赦文"
+        ],
+        "status": "照 照主度"
+      },
+      {
+        "celestial_body": "木",
+        "yao_stars": [
+          "天关"
+        ],
+        "status": "照 照主度"
+      },
+      {
+        "celestial_body": "火",
+        "yao_stars": [
+          "天印",
+          "文星",
+          "科名",
+          "仁元",
+          "爵星",
+          "地驿",
+          "权星"
+        ],
+        "status": "照 照主度"
+      },
+      {
+        "celestial_body": "土",
+        "yao_stars": [],
+        "status": ""
+      },
+      {
+        "celestial_body": "气",
+        "yao_stars": [
+          "廕星",
+          "荐元"
+        ],
+        "status": "照 照主度",
+        "note": "（ 月行辛酉）"
+      },
+      {
+        "celestial_body": "孛",
+        "yao_stars": [],
+        "status": ""
+      },
+      {
+        "celestial_body": "罗",
+        "yao_stars": [
+          "禄神",
+          "催官"
+        ],
+        "status": "照 照主度"
+      },
+      {
+        "celestial_body": "计",
+        "yao_stars": [
+          "天嗣",
+          "文魁",
+          "官星",
+          "魁星"
+        ],
+        "status": "照 照主度"
+      }
+    ],
+    "special_notes": [
+      {
+        "key": "暗",
+        "description": "岁星吉神制化为用"
+      },
+      {
+        "key": "耗",
+        "description": "填星为难忌到 主 度适在 度无干"
+      },
+      {
+        "key": "刑",
+        "description": "罗睺吉神制化为用"
+      },
+      {
+        "key": "谢",
+        "description": "月孛为难忌到 主 度适在 度无碍"
+      }
+    ]
+  },
+  {
+    "title": "戊申化曜",
+    "main_stars": [
+      {
+        "celestial_body": "日",
+        "yao_stars": [
+          "天富"
+        ],
+        "status": "照 照主度"
+      },
+      {
+        "celestial_body": "月",
+        "yao_stars": [
+          "喜神"
+        ],
+        "status": "照 照主度"
+      },
+      {
+        "celestial_body": "金",
+        "yao_stars": [
+          "权星",
+          "赦文",
+          "荐元"
+        ],
+        "status": "照 照主度",
+        "note": "（ 月行丁午）"
+      },
+      {
+        "celestial_body": "水",
+        "yao_stars": [
+          "福星",
+          "禄元",
+          "天关"
+        ],
+        "status": "照 照主度"
+      },
+      {
+        "celestial_body": "木",
+        "yao_stars": [
+          "催官",
+          "马元",
+          "地驿",
+          "贵元",
+          "文星"
+        ],
+        "status": "照 照主度"
+      },
+      {
+        "celestial_body": "火",
+        "yao_stars": [
+          "文魁",
+          "魁星"
+        ],
+        "status": "照 照主度"
+      },
+      {
+        "celestial_body": "土",
+        "yao_stars": [
+          "禄神",
+          "天禄",
+          "印星",
+          "科名",
+          "仁元",
+          "寿元",
+          "爵星",
+          "禄勋"
+        ],
+        "status": "照 照主度"
+      },
+      {
+        "celestial_body": "气",
+        "yao_stars": [],
+        "status": ""
+      },
+      {
+        "celestial_body": "孛",
+        "yao_stars": [
+          "天印",
+          "官星"
+        ],
+        "status": "照 照主度"
+      },
+      {
+        "celestial_body": "罗",
+        "yao_stars": [
+          "天嗣",
+          "天贵"
+        ],
+        "status": "照 照主度"
+      },
+      {
+        "celestial_body": "计",
+        "yao_stars": [
+          "廕星"
+        ],
+        "status": "照 照主度"
+      }
+    ],
+    "special_notes": [
+      {
+        "key": "暗",
+        "description": "太阴吉神化解为福"
+      },
+      {
+        "key": "耗",
+        "description": "紫气为难忌到 主 度适在 度无涉"
+      },
+      {
+        "key": "刑",
+        "description": "荧星吉神制化为用"
+      },
+      {
+        "key": "谢",
+        "description": "岁星吉神化解为恩"
+      }
+    ]
+  },
+  {
+    "title": "己酉化曜",
+    "main_stars": [
+      {
+        "celestial_body": "日",
+        "yao_stars": [
+          "禄元"
+        ],
+        "status": "照 照主度"
+      },
+      {
+        "celestial_body": "月",
+        "yao_stars": [
+          "天禄",
+          "禄勋"
+        ],
+        "status": "照 照主度"
+      },
+      {
+        "celestial_body": "金",
+        "yao_stars": [
+          "文魁",
+          "魁星",
+          "爵星",
+          "荐元"
+        ],
+        "status": "照 照主度",
+        "note": "（月行丁午）"
+      },
+      {
+        "celestial_body": "水",
+        "yao_stars": [
+          "天天",
+          "地驿"
+        ],
+        "status": "照 照主度"
+      },
+      {
+        "celestial_body": "木",
+        "yao_stars": [
+          "天印",
+          "马元",
+          "权星",
+          "贵元"
+        ],
+        "status": "照 照主度"
+      },
+      {
+        "celestial_body": "火",
+        "yao_stars": [
+          "禄神",
+          "天嗣",
+          "官星"
+        ],
+        "status": "照 照主度"
+      },
+      {
+        "celestial_body": "土",
+        "yao_stars": [
+          "喜神",
+          "科名",
+          "仁元",
+          "寿元",
+          "赦文"
+        ],
+        "status": "照 照主度"
+      },
+      {
+        "celestial_body": "气",
+        "yao_stars": [
+          "福星",
+          "文星",
+          "催官"
+        ],
+        "status": "照 照主度"
+      },
+      {
+        "celestial_body": "孛",
+        "yao_stars": [
+          "罗廕星",
+          "印星"
+        ],
+        "status": "照 照主度"
+      },
+      {
+        "celestial_body": "计",
+        "yao_stars": [
+          "天贵"
+        ],
+        "status": "照 照主度"
+      }
+    ],
+    "special_notes": [
+      {
+        "key": "暗",
+        "description": "填星吉神化解为恩"
+      },
+      {
+        "key": "耗",
+        "description": "辰星吉神化解为福"
+      },
+      {
+        "key": "刑",
+        "description": "月孛为难忌到 主 度适在 度无忌"
+      },
+      {
+        "key": "谢",
+        "description": "太白吉神化解为恩"
+      }
+    ]
+  },
+  {
+    "title": "庚戌化曜",
+    "main_stars": [
+      {
+        "celestial_body": "日",
+        "yao_stars": [
+          "天职"
+        ],
+        "status": "照 照主度"
+      },
+      {
+        "celestial_body": "月",
+        "yao_stars": [
+          "权星"
+        ],
+        "status": "照 照主度"
+      },
+      {
+        "celestial_body": "金",
+        "yao_stars": [
+          "禄神",
+          "天印",
+          "天关",
+          "喜神",
+          "印星",
+          "科名",
+          "仁元",
+          "寿元",
+          "官星",
+          "爵星",
+          "地驿"
+        ],
+        "status": "照 照主度"
+      },
+      {
+        "celestial_body": "水",
+        "yao_stars": [
+          "天禄",
+          "文魁",
+          "文星",
+          "马元",
+          "贵元",
+          "魁星",
+          "禄元",
+          "禄勋"
+        ],
+        "status": "照 照主度"
+      },
+      {
+        "celestial_body": "木",
+        "yao_stars": [
+          "赦文"
+        ],
+        "status": "照 照主度"
+      },
+      {
+        "celestial_body": "火",
+        "yao_stars": [
+          "廕星",
+          "荐元"
+        ],
+        "status": "照 照主度",
+        "note": "（ 月行甲寅）"
+      },
+      {
+        "celestial_body": "土",
+        "yao_stars": [],
+        "status": ""
+      },
+      {
+        "celestial_body": "气",
+        "yao_stars": [],
+        "status": ""
+      },
+      {
+        "celestial_body": "孛",
+        "yao_stars": [
+          "天嗣",
+          "催官",
+          "天贵"
+        ],
+        "status": "照 照主度"
+      },
+      {
+        "celestial_body": "罗",
+        "yao_stars": [],
+        "status": ""
+      },
+      {
+        "celestial_body": "计",
+        "yao_stars": [
+          "福星"
+        ],
+        "status": "照 照主度"
+      }
+    ],
+    "special_notes": [
+      {
+        "key": "暗",
+        "description": "紫气为难忌到 主 度适在 度不忌"
+      },
+      {
+        "key": "耗",
+        "description": "罗睺为难忌到 主 度适在 度无涉"
+      },
+      {
+        "key": "刑",
+        "description": "岁星逢赦不忌"
+      },
+      {
+        "key": "谢",
+        "description": "填星为难忌到 主 度适在 度无干"
+      }
+    ]
+  },
+  {
+    "title": "辛亥化曜",
+    "main_stars": [
+      {
+        "celestial_body": "日",
+        "yao_stars": [
+          "天官"
+        ],
+        "status": "照 照主度"
+      },
+      {
+        "celestial_body": "月",
+        "yao_stars": [],
+        "status": ""
+      },
+      {
+        "celestial_body": "金",
+        "yao_stars": [
+          "科名",
+          "仁元",
+          "禄元",
+          "天关",
+          "寿元"
+        ],
+        "status": "照 照主度"
+      },
+      {
+        "celestial_body": "水",
+        "yao_stars": [
+          "贵元",
+          "马元",
+          "赦文"
+        ],
+        "status": "照 照主度"
+      },
+      {
+        "celestial_body": "木",
+        "yao_stars": [
+          "喜神",
+          "天嗣",
+          "官星"
+        ],
+        "status": "照 照主度"
+      },
+      {
+        "celestial_body": "火",
+        "yao_stars": [
+          "地驿",
+          "天贵",
+          "爵星"
+        ],
+        "status": "照 照主度"
+      },
+      {
+        "celestial_body": "土",
+        "yao_stars": [
+          "天印",
+          "文星",
+          "催官",
+          "权星",
+          "荐元"
+        ],
+        "status": "照 照主度",
+        "note": "（月行巳宫）"
+      },
+      {
+        "celestial_body": "气",
+        "yao_stars": [
+          "禄神",
+          "天禄",
+          "禄勋"
+        ],
+        "status": "照 照主度"
+      },
+      {
+        "celestial_body": "孛",
+        "yao_stars": [
+          "廕星",
+          "文魁",
+          "魁星"
+        ],
+        "status": "照 照主度"
+      },
+      {
+        "celestial_body": "罗",
+        "yao_stars": [
+          "福星"
+        ],
+        "status": "照 照主度"
+      },
+      {
+        "celestial_body": "计",
+        "yao_stars": [
+          "印星"
+        ],
+        "status": "照 照主度"
+      }
+    ],
+    "special_notes": [
+      {
+        "key": "暗",
+        "description": "辰星吉神制化为用"
+      },
+      {
+        "key": "耗",
+        "description": "计都为仇忌到 主 度适在 度不犯"
+      },
+      {
+        "key": "刑",
+        "description": "太白吉神化解为恩"
+      },
+      {
+        "key": "谢",
+        "description": "太阴不必躔照 主 度适在 度无干"
+      }
+    ]
+  },
+  {
+    "title": "壬子化曜",
+    "main_stars": [
+      {
+        "celestial_body": "日",
+        "yao_stars": [
+          "禄神",
+          "文星"
+        ],
+        "status": "照 照主度"
+      },
+      {
+        "celestial_body": "月",
+        "yao_stars": [
+          "天印",
+          "官星",
+          "催官"
+        ],
+        "status": "照 照主度"
+      },
+      {
+        "celestial_body": "金",
+        "yao_stars": [
+          "天嗣",
+          "天贵"
+        ],
+        "status": "照 照主度"
+      },
+      {
+        "celestial_body": "水",
+        "yao_stars": [
+          "印星",
+          "科名",
+          "仁元",
+          "荐元"
+        ],
+        "status": "照 照主度",
+        "note": "（月行庚申）"
+      },
+      {
+        "celestial_body": "木",
+        "yao_stars": [
+          "廕星",
+          "禄元",
+          "寿元",
+          "马元",
+          "地驿",
+          "贵元"
+        ],
+        "status": "照 照主度"
+      },
+      {
+        "celestial_body": "火",
+        "yao_stars": [
+          "福星",
+          "赦文"
+        ],
+        "status": "照 照主度"
+      },
+      {
+        "celestial_body": "土",
+        "yao_stars": [
+          "天关",
+          "爵星"
+        ],
+        "status": "照 照主度"
+      },
+      {
+        "celestial_body": "气",
+        "yao_stars": [
+          "权星",
+          "文魁",
+          "魁星"
+        ],
+        "status": "照 照主度"
+      },
+      {
+        "celestial_body": "孛",
+        "yao_stars": [
+          "喜神"
+        ],
+        "status": "照 照主度"
+      },
+      {
+        "celestial_body": "罗",
+        "yao_stars": [],
+        "status": ""
+      },
+      {
+        "celestial_body": "计",
+        "yao_stars": [
+          "天禄",
+          "禄勋"
+        ],
+        "status": "照 照主度"
+      }
+    ],
+    "special_notes": [
+      {
+        "key": "暗",
+        "description": "罗睺为难忌到 主 度适在 度无犯"
+      },
+      {
+        "key": "耗",
+        "description": "月孛为仇忌到 主 度适在 度不忌刑填星吉神制化为用"
+      },
+      {
+        "key": "谢",
+        "description": "辰星吉神化解为恩"
+      }
+    ]
+  },
+  {
+    "title": "癸丑化曜",
+    "main_stars": [
+      {
+        "celestial_body": "日",
+        "yao_stars": [
+          "天财"
+        ],
+        "status": "照 照主度"
+      },
+      {
+        "celestial_body": "月",
+        "yao_stars": [
+          "禄神",
+          "文星"
+        ],
+        "status": "照 照主度"
+      },
+      {
+        "celestial_body": "金",
+        "yao_stars": [
+          "廕星"
+        ],
+        "status": "照 照主度"
+      },
+      {
+        "celestial_body": "水",
+        "yao_stars": [
+          "天印",
+          "科名",
+          "仁元",
+          "爵星",
+          "地驿",
+          "权星"
+        ],
+        "status": "照 照主度"
+      },
+      {
+        "celestial_body": "木",
+        "yao_stars": [
+          "文魁",
+          "魁星",
+          "马元",
+          "寿元",
+          "贵元",
+          "天贵"
+        ],
+        "status": "照 照主度"
+      },
+      {
+        "celestial_body": "火",
+        "yao_stars": [
+          "喜神",
+          "赦文"
+        ],
+        "status": "照 照主度"
+      },
+      {
+        "celestial_body": "土",
+        "yao_stars": [
+          "天嗣",
+          "官星",
+          "禄元",
+          "天关"
+        ],
+        "status": "照 照主度"
+      },
+      {
+        "celestial_body": "气",
+        "yao_stars": [],
+        "status": ""
+      },
+      {
+        "celestial_body": "孛",
+        "yao_stars": [
+          "福星",
+          "印星",
+          "荐元"
+        ],
+        "status": "照 照主度",
+        "note": "（月行乙卯）"
+      },
+      {
+        "celestial_body": "罗",
+        "yao_stars": [
+          "天禄",
+          "禄勋"
+        ],
+        "status": "照 照主度"
+      },
+      {
+        "celestial_body": "计",
+        "yao_stars": [
+          "催官"
+        ],
+        "status": "照 照主度"
+      }
+    ],
+    "special_notes": [
+      {
+        "key": "暗",
+        "description": "计都为仇忌到 主 度适在 度无涉"
+      },
+      {
+        "key": "耗",
+        "description": "荧星吉神制化为用"
+      },
+      {
+        "key": "刑",
+        "description": "太阴吉神化解为福"
+      },
+      {
+        "key": "谢",
+        "description": "紫气为难忌到 主 度适在 度无碍"
+      }
+    ]
+  },
+  {
+    "title": "甲寅化曜",
+    "main_stars": [
+      {
+        "celestial_body": "日",
+        "yao_stars": [
+          "天关"
+        ],
+        "status": "照 照主度"
+      },
+      {
+        "celestial_body": "月",
+        "yao_stars": [
+          "天嗣",
+          "文魁",
+          "天贵",
+          "魁星"
+        ],
+        "status": "照 照主度"
+      },
+      {
+        "celestial_body": "金",
+        "yao_stars": [
+          "催官",
+          "地驿"
+        ],
+        "status": "照 照主度"
+      },
+      {
+        "celestial_body": "水",
+        "yao_stars": [
+          "寿元",
+          "马元",
+          "赦文",
+          "贵元"
+        ],
+        "status": "照 照主度"
+      },
+      {
+        "celestial_body": "木",
+        "yao_stars": [
+          "福星",
+          "印星",
+          "禄神",
+          "禄元",
+          "科名",
+          "仁元",
+          "爵星"
+        ],
+        "status": "照 照主度"
+      },
+      {
+        "celestial_body": "火",
+        "yao_stars": [
+          "天禄",
+          "禄勋"
+        ],
+        "status": "照 照主度"
+      },
+      {
+        "celestial_body": "土",
+        "yao_stars": [
+          "廕星"
+        ],
+        "status": "照 照主度"
+      },
+      {
+        "celestial_body": "气",
+        "yao_stars": [
+          "天印",
+          "官星"
+        ],
+        "status": "照 照主度"
+      },
+      {
+        "celestial_body": "孛",
+        "yao_stars": [],
+        "status": ""
+      },
+      {
+        "celestial_body": "罗",
+        "yao_stars": [
+          "喜神",
+          "文星",
+          "权星"
+        ],
+        "status": "照 照主度"
+      },
+      {
+        "celestial_body": "计",
+        "yao_stars": [
+          "荐元"
+        ],
+        "status": "照 照主度",
+        "note": "（月行壬亥）"
+      }
+    ],
+    "special_notes": [
+      {
+        "key": "暗",
+        "description": "月孛为难忌到 主 度适在 度不犯"
+      },
+      {
+        "key": "耗",
+        "description": "太白吉神制化为用"
+      },
+      {
+        "key": "刑",
+        "description": "辰星吉神化解为福"
+      },
+      {
+        "key": "谢",
+        "description": "计都为仇忌到 主 度适在 度无干"
+      }
+    ]
+  },
+  {
+    "title": "乙卯化曜",
+    "main_stars": [
+      {
+        "celestial_body": "日",
+        "yao_stars": [
+          "文魁",
+          "印星",
+          "天关",
+          "魁星"
+        ],
+        "status": "照 照主度"
+      },
+      {
+        "celestial_body": "月",
+        "yao_stars": [
+          "廕星"
+        ],
+        "status": "照 照主度"
+      },
+      {
+        "celestial_body": "金",
+        "yao_stars": [
+          "福星"
+        ],
+        "status": "照 照主度"
+      },
+      {
+        "celestial_body": "水",
+        "yao_stars": [
+          "禄神",
+          "天嗣",
+          "官星",
+          "催官",
+          "贵元",
+          "寿元",
+          "马元"
+        ],
+        "status": "照 照主度"
+      },
+      {
+        "celestial_body": "木",
+        "yao_stars": [
+          "科名",
+          "仁元",
+          "赦文"
+        ],
+        "status": "照 照主度"
+      },
+      {
+        "celestial_body": "火",
+        "yao_stars": [
+          "禄元",
+          "地驿"
+        ],
+        "status": "照 照主度"
+      },
+      {
+        "celestial_body": "土",
+        "yao_stars": [
+          "天贵"
+        ],
+        "status": "照 照主度"
+      },
+      {
+        "celestial_body": "气",
+        "yao_stars": [
+          "爵星"
+        ],
+        "status": "照 照主度"
+      },
+      {
+        "celestial_body": "孛",
+        "yao_stars": [
+          "天禄",
+          "禄勋"
+        ],
+        "status": "照 照主度"
+      },
+      {
+        "celestial_body": "罗",
+        "yao_stars": [
+          "荐元"
+        ],
+        "status": "照 照主度",
+        "note": "（月行癸子）"
+      }
+    ],
+    "special_notes": [
+      {
+        "key": "暗",
+        "description": "荧星吉神制化为用"
+      },
+      {
+        "key": "耗",
+        "description": "岁星吉神化解为福"
+      },
+      {
+        "key": "刑",
+        "description": "紫气为仇忌到 主 度适在 度无干"
+      },
+      {
+        "key": "谢",
+        "description": "罗睺为仇忌到 主 度适在 度不犯"
+      }
+    ]
+  },
+  {
+    "title": "丙辰化曜",
+    "main_stars": [
+      {
+        "celestial_body": "日",
+        "yao_stars": [
+          "催官"
+        ],
+        "status": "照 照主度"
+      },
+      {
+        "celestial_body": "月",
+        "yao_stars": [
+          "金文星"
+        ],
+        "status": "照 照主度"
+      },
+      {
+        "celestial_body": "水",
+        "yao_stars": [
+          "廕星",
+          "禄元"
+        ],
+        "status": "照 照主度"
+      },
+      {
+        "celestial_body": "木",
+        "yao_stars": [
+          "天禄",
+          "天关",
+          "禄勋",
+          "贵元",
+          "马元",
+          "地驿",
+          "荐元"
+        ],
+        "status": "照 照主度",
+        "note": "（月行丙巳）"
+      },
+      {
+        "celestial_body": "火",
+        "yao_stars": [
+          "印星",
+          "科名",
+          "仁元"
+        ],
+        "status": "照 照主度"
+      },
+      {
+        "celestial_body": "土",
+        "yao_stars": [
+          "福星",
+          "寿元",
+          "赦文"
+        ],
+        "status": "照 照主度"
+      },
+      {
+        "celestial_body": "气",
+        "yao_stars": [
+          "喜神",
+          "天嗣",
+          "天贵"
+        ],
+        "status": "照 照主度"
+      },
+      {
+        "celestial_body": "孛",
+        "yao_stars": [
+          "权星",
+          "爵星"
+        ],
+        "status": "照 照主度"
+      },
+      {
+        "celestial_body": "罗",
+        "yao_stars": [
+          "天印",
+          "文魁",
+          "官星",
+          "魁星"
+        ],
+        "status": "照 照主度"
+      },
+      {
+        "celestial_body": "计",
+        "yao_stars": [
+          "禄神"
+        ],
+        "status": "照 照主度"
+      }
+    ],
+    "special_notes": [
+      {
+        "key": "暗",
+        "description": "太白为仇忌到 主 度适在 度不犯"
+      },
+      {
+        "key": "耗",
+        "description": "太阴不必躔照 主 度适在 度无碍"
+      },
+      {
+        "key": "刑",
+        "description": "计都为仇忌到 主 度适在 度不犯"
+      },
+      {
+        "key": "谢",
+        "description": "荧星吉神化解为福"
+      }
+    ]
+  },
+  {
+    "title": "丁巳化曜",
+    "main_stars": [
+      {
+        "celestial_body": "日",
+        "yao_stars": [
+          "禄元"
+        ],
+        "status": "照 照主度"
+      },
+      {
+        "celestial_body": "月",
+        "yao_stars": [
+          "福星",
+          "印星"
+        ],
+        "status": "照 照主度"
+      },
+      {
+        "celestial_body": "金",
+        "yao_stars": [
+          "天禄",
+          "禄勋",
+          "赦文"
+        ],
+        "status": "照 照主度"
+      },
+      {
+        "celestial_body": "水",
+        "yao_stars": [
+          "喜神",
+          "地驿",
+          "天贵"
+        ],
+        "status": "照 照主度"
+      },
+      {
+        "celestial_body": "木",
+        "yao_stars": [
+          "天关",
+          "贵元",
+          "爵星",
+          "马元"
+        ],
+        "status": "照 照主度"
+      },
+      {
+        "celestial_body": "火",
+        "yao_stars": [
+          "天印",
+          "文星",
+          "科名",
+          "仁元",
+          "权星"
+        ],
+        "status": "照 照主度"
+      },
+      {
+        "celestial_body": "土",
+        "yao_stars": [
+          "寿元"
+        ],
+        "status": "照 照主度"
+      },
+      {
+        "celestial_body": "气",
+        "yao_stars": [
+          "廕星",
+          "荐元"
+        ],
+        "status": "照 照主度",
+        "note": "（ 月行辛酉）"
+      },
+      {
+        "celestial_body": "孛",
+        "yao_stars": [],
+        "status": ""
+      },
+      {
+        "celestial_body": "罗",
+        "yao_stars": [
+          "禄神",
+          "催官"
+        ],
+        "status": "照 照主度"
+      },
+      {
+        "celestial_body": "计",
+        "yao_stars": [
+          "天嗣",
+          "文魁",
+          "官星",
+          "魁星"
+        ],
+        "status": "照 照主度"
+      }
+    ],
+    "special_notes": [
+      {
+        "key": "暗",
+        "description": "岁星吉神化解为恩"
+      },
+      {
+        "key": "耗",
+        "description": "填星为仇忌到 主 度适在 度不犯"
+      },
+      {
+        "key": "刑",
+        "description": "罗睺吉神制化为用"
+      },
+      {
+        "key": "谢",
+        "description": "月孛为难忌到 主 度适在 度无碍"
+      }
+    ]
+  },
+  {
+    "title": "戊午化曜",
+    "main_stars": [
+      {
+        "celestial_body": "日",
+        "yao_stars": [
+          "天富"
+        ],
+        "status": "照 照主度"
+      },
+      {
+        "celestial_body": "月",
+        "yao_stars": [
+          "喜神"
+        ],
+        "status": "照 照主度"
+      },
+      {
+        "celestial_body": "金",
+        "yao_stars": [
+          "权星",
+          "地驿",
+          "荐元"
+        ],
+        "status": "照 照主度",
+        "note": "（月行丁午）"
+      },
+      {
+        "celestial_body": "水",
+        "yao_stars": [
+          "福星",
+          "禄元",
+          "天关",
+          "爵星",
+          "马元",
+          "贵元"
+        ],
+        "status": "照 照主度"
+      },
+      {
+        "celestial_body": "木",
+        "yao_stars": [
+          "催官",
+          "文星",
+          "赦文"
+        ],
+        "status": "照 照主度"
+      },
+      {
+        "celestial_body": "火",
+        "yao_stars": [
+          "文魁",
+          "魁星",
+          "寿元"
+        ],
+        "status": "照 照主度"
+      },
+      {
+        "celestial_body": "土",
+        "yao_stars": [
+          "禄神",
+          "天禄",
+          "印星",
+          "科名",
+          "仁元",
+          "禄勋"
+        ],
+        "status": "照 照主度"
+      },
+      {
+        "celestial_body": "孛",
+        "yao_stars": [
+          "天印",
+          "官星"
+        ],
+        "status": "照 照主度"
+      },
+      {
+        "celestial_body": "罗",
+        "yao_stars": [
+          "天嗣",
+          "官贵"
+        ],
+        "status": "照 照主度"
+      },
+      {
+        "celestial_body": "计",
+        "yao_stars": [
+          "廕星"
+        ],
+        "status": "照 照主度"
+      }
+    ],
+    "special_notes": [
+      {
+        "key": "暗",
+        "description": "太阴吉神化解为福"
+      },
+      {
+        "key": "耗",
+        "description": "紫气为难忌到 主 度适在 度无涉"
+      },
+      {
+        "key": "刑",
+        "description": "荧星吉神化解为福"
+      },
+      {
+        "key": "谢",
+        "description": "岁星吉神化解为福"
+      }
+    ]
+  },
+  {
+    "title": "己未化曜",
+    "main_stars": [
+      {
+        "celestial_body": "日",
+        "yao_stars": [
+          "禄元"
+        ],
+        "status": "照 照主度"
+      },
+      {
+        "celestial_body": "月",
+        "yao_stars": [
+          "天禄",
+          "禄勋"
+        ],
+        "status": "照 照主度"
+      },
+      {
+        "celestial_body": "金",
+        "yao_stars": [
+          "文魁",
+          "魁星",
+          "赦文",
+          "荐元"
+        ],
+        "status": "照 照主度",
+        "note": "（ 月行丁午）"
+      },
+      {
+        "celestial_body": "水",
+        "yao_stars": [
+          "天关",
+          "贵元",
+          "马元"
+        ],
+        "status": "照 照主度"
+      },
+      {
+        "celestial_body": "木",
+        "yao_stars": [
+          "天印",
+          "权星"
+        ],
+        "status": "照 照主度"
+      },
+      {
+        "celestial_body": "火",
+        "yao_stars": [
+          "天嗣",
+          "禄神",
+          "官星",
+          "寿元",
+          "爵星",
+          "地驿"
+        ],
+        "status": "照 照主度"
+      },
+      {
+        "celestial_body": "土",
+        "yao_stars": [
+          "喜神",
+          "科名",
+          "仁元"
+        ],
+        "status": "照 照主度"
+      },
+      {
+        "celestial_body": "气",
+        "yao_stars": [
+          "福星",
+          "文星",
+          "催官"
+        ],
+        "status": "照 照主度"
+      },
+      {
+        "celestial_body": "孛",
+        "yao_stars": [],
+        "status": ""
+      },
+      {
+        "celestial_body": "罗",
+        "yao_stars": [
+          "廕星",
+          "印星"
+        ],
+        "status": "照 照主度"
+      },
+      {
+        "celestial_body": "计",
+        "yao_stars": [
+          "天贵"
+        ],
+        "status": "照 照主度"
+      }
+    ],
+    "special_notes": [
+      {
+        "key": "暗",
+        "description": "填星吉神化解为恩"
+      },
+      {
+        "key": "耗",
+        "description": "辰星吉神化解为恩"
+      },
+      {
+        "key": "刑",
+        "description": "月孛为难忌到 主 度适在 度不碍"
+      },
+      {
+        "key": "谢",
+        "description": "太白吉神化解为恩"
+      }
+    ]
+  },
+  {
+    "title": "庚申化曜",
+    "main_stars": [
+      {
+        "celestial_body": "日",
+        "yao_stars": [
+          "天职"
+        ],
+        "status": "照 照主度"
+      },
+      {
+        "celestial_body": "月",
+        "yao_stars": [
+          "权星"
+        ],
+        "status": "照 照主度"
+      },
+      {
+        "celestial_body": "金",
+        "yao_stars": [
+          "禄神",
+          "天印",
+          "喜神",
+          "科名",
+          "仁元",
+          "天关",
+          "赦文",
+          "官星",
+          "印星"
+        ],
+        "status": "照 照主度"
+      },
+      {
+        "celestial_body": "水",
+        "yao_stars": [
+          "天禄",
+          "文魁",
+          "禄元",
+          "魁星",
+          "禄勋",
+          "文星"
+        ],
+        "status": "照 照主度"
+      },
+      {
+        "celestial_body": "木",
+        "yao_stars": [
+          "马元",
+          "地驿",
+          "贵元",
+          "寿元"
+        ],
+        "status": "照 照主度"
+      },
+      {
+        "celestial_body": "火",
+        "yao_stars": [
+          "廕星",
+          "荐元"
+        ],
+        "status": "照 照主度",
+        "note": "（ 月行甲寅）"
+      },
+      {
+        "celestial_body": "土",
+        "yao_stars": [
+          "爵星"
+        ],
+        "status": "照 照主度"
+      },
+      {
+        "celestial_body": "气",
+        "yao_stars": [],
+        "status": ""
+      },
+      {
+        "celestial_body": "孛",
+        "yao_stars": [
+          "天嗣",
+          "催官",
+          "天贵"
+        ],
+        "status": "照 照主度"
+      },
+      {
+        "celestial_body": "罗",
+        "yao_stars": [
+          "计福星"
+        ],
+        "status": "照 照主度"
+      }
+    ],
+    "special_notes": [
+      {
+        "key": "暗",
+        "description": "紫气为难忌到 主 度适在 度不犯"
+      },
+      {
+        "key": "耗",
+        "description": "罗睺为难忌到 主 度适在 度无干"
+      },
+      {
+        "key": "刑",
+        "description": "岁星吉神化解为恩"
+      },
+      {
+        "key": "谢",
+        "description": "填星为仇忌到 主 度适在 度不碍"
+      }
+    ]
+  },
+  {
+    "title": "辛酉化曜",
+    "main_stars": [
+      {
+        "celestial_body": "日",
+        "yao_stars": [
+          "天官"
+        ],
+        "status": "照 照主度"
+      },
+      {
+        "celestial_body": "月",
+        "yao_stars": [],
+        "status": ""
+      },
+      {
+        "celestial_body": "金",
+        "yao_stars": [
+          "科名",
+          "仁元",
+          "禄元",
+          "天关",
+          "爵星"
+        ],
+        "status": "照 照主度"
+      },
+      {
+        "celestial_body": "水",
+        "yao_stars": [
+          "地驿"
+        ],
+        "status": "照 照主度"
+      },
+      {
+        "celestial_body": "火",
+        "yao_stars": [
+          "天贵"
+        ],
+        "status": "照 照主度"
+      },
+      {
+        "celestial_body": "土",
+        "yao_stars": [
+          "天印",
+          "文星",
+          "催官",
+          "赦文",
+          "权星",
+          "荐元"
+        ],
+        "status": "照 照主度",
+        "note": "（ 月行巳宫）"
+      },
+      {
+        "celestial_body": "气",
+        "yao_stars": [
+          "禄神",
+          "天禄",
+          "禄勋"
+        ],
+        "status": "照 照主度"
+      },
+      {
+        "celestial_body": "孛",
+        "yao_stars": [
+          "廕星",
+          "文魁",
+          "魁星"
+        ],
+        "status": "照 照主度"
+      },
+      {
+        "celestial_body": "罗",
+        "yao_stars": [
+          "福星"
+        ],
+        "status": "照 照主度"
+      },
+      {
+        "celestial_body": "计",
+        "yao_stars": [
+          "印星"
+        ],
+        "status": "照 照主度"
+      }
+    ],
+    "special_notes": [
+      {
+        "key": "暗",
+        "description": "辰星为仇忌到 主 度适在 度无犯"
+      },
+      {
+        "key": "耗",
+        "description": "计都为仇忌到 主 度适在 度不碍"
+      },
+      {
+        "key": "刑",
+        "description": "太白吉神化解为恩"
+      },
+      {
+        "key": "谢",
+        "description": "太阴不必躔照 主 度适在 度无妨"
+      }
+    ]
+  },
+  {
+    "title": "壬戌化曜",
+    "main_stars": [
+      {
+        "celestial_body": "日",
+        "yao_stars": [
+          "禄神",
+          "文星"
+        ],
+        "status": "照 照主度"
+      },
+      {
+        "celestial_body": "月",
+        "yao_stars": [
+          "天印",
+          "官星",
+          "催官"
+        ],
+        "status": "照 照主度"
+      },
+      {
+        "celestial_body": "金",
+        "yao_stars": [
+          "天嗣",
+          "天贵",
+          "爵星",
+          "地驿"
+        ],
+        "status": "照 照主度"
+      },
+      {
+        "celestial_body": "水",
+        "yao_stars": [
+          "印星",
+          "科名",
+          "仁元",
+          "贵元",
+          "寿元",
+          "马元",
+          "荐元"
+        ],
+        "status": "照 照主度",
+        "note": "（ 月行庚申）"
+      },
+      {
+        "celestial_body": "木",
+        "yao_stars": [
+          "廕星",
+          "禄元",
+          "赦文"
+        ],
+        "status": "照 照主度"
+      },
+      {
+        "celestial_body": "火",
+        "yao_stars": [
+          "福星"
+        ],
+        "status": "照 照主度"
+      },
+      {
+        "celestial_body": "土",
+        "yao_stars": [
+          "天关"
+        ],
+        "status": "照 照主度"
+      },
+      {
+        "celestial_body": "气",
+        "yao_stars": [
+          "权星",
+          "文星",
+          "权星"
+        ],
+        "status": "照 照主度"
+      },
+      {
+        "celestial_body": "孛",
+        "yao_stars": [
+          "喜神"
+        ],
+        "status": "照 照主度"
+      },
+      {
+        "celestial_body": "罗",
+        "yao_stars": [],
+        "status": ""
+      },
+      {
+        "celestial_body": "计",
+        "yao_stars": [
+          "天禄",
+          "禄勋"
+        ],
+        "status": "照 照主度"
+      }
+    ],
+    "special_notes": [
+      {
+        "key": "暗",
+        "description": "罗睺为难忌到 主 度适在 度无妨"
+      },
+      {
+        "key": "耗",
+        "description": "月孛为仇忌到 主 度适在 度无碍"
+      },
+      {
+        "key": "刑",
+        "description": "填星为仇忌到 主 度适在 度无干"
+      },
+      {
+        "key": "谢",
+        "description": "辰星吉神化解为恩"
+      }
+    ]
+  },
+  {
+    "title": "癸亥化曜",
+    "main_stars": [
+      {
+        "celestial_body": "日",
+        "yao_stars": [
+          "天财"
+        ],
+        "status": "照 照主度"
+      },
+      {
+        "celestial_body": "月",
+        "yao_stars": [
+          "禄神",
+          "文星"
+        ],
+        "status": "照 照主度"
+      },
+      {
+        "celestial_body": "金",
+        "yao_stars": [
+          "廕星"
+        ],
+        "status": "照 照主度"
+      },
+      {
+        "celestial_body": "水",
+        "yao_stars": [
+          "天印",
+          "科名",
+          "仁元",
+          "寿元",
+          "马元",
+          "贵元",
+          "权星",
+          "赦文"
+        ],
+        "status": "照 照主度"
+      },
+      {
+        "celestial_body": "木",
+        "yao_stars": [
+          "文魁",
+          "魁星",
+          "天贵"
+        ],
+        "status": "照 照主度"
+      },
+      {
+        "celestial_body": "火",
+        "yao_stars": [
+          "喜神",
+          "爵星",
+          "地驿"
+        ],
+        "status": "照 照主度"
+      },
+      {
+        "celestial_body": "土",
+        "yao_stars": [
+          "天嗣",
+          "官星",
+          "禄元",
+          "天关"
+        ],
+        "status": "照 照主度"
+      },
+      {
+        "celestial_body": "气",
+        "yao_stars": [],
+        "status": ""
+      },
+      {
+        "celestial_body": "孛",
+        "yao_stars": [
+          "印星",
+          "福星",
+          "荐元"
+        ],
+        "status": "照 照主度",
+        "note": "（ 月行乙卯）"
+      },
+      {
+        "celestial_body": "罗",
+        "yao_stars": [
+          "天禄",
+          "禄勋"
+        ],
+        "status": "照 照主度"
+      },
+      {
+        "celestial_body": "计",
+        "yao_stars": [
+          "催官"
+        ],
+        "status": "照 照主度"
+      }
+    ],
+    "special_notes": [
+      {
+        "key": "暗",
+        "description": "计都为仇忌到 主 度适在 度无干"
+      },
+      {
+        "key": "耗",
+        "description": "荧星吉神化解为恩"
+      },
+      {
+        "key": "刑",
+        "description": "太阴吉神化解为福"
+      },
+      {
+        "key": "谢",
+        "description": "紫气为难忌到 主 度适在 度无碍"
+      }
+    ]
+  }
+]
